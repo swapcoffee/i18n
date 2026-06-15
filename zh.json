@@ -93,7 +93,7 @@
     "stakeButton": {
         "stake": "质押",
         "tooltip": [
-            "• 您可以质押您的TON并接收{output_amount} {symbol}",
+            "• 您可以质押您的GRAM并接收{output_amount} {symbol}",
             "• 此外，通过质押您有资格获得奖励"
         ]
     },
@@ -101,21 +101,21 @@
         "unstake": "{hours}小时后解质押",
         "unstakeNow": "立即解质押",
         "tooltip_later": [
-            "• 解质押{symbol}可以稍微多接收一些TON",
-            "• 解质押后您将接收{output_amount} TON",
+            "• 解质押{symbol}可以稍微多接收一些GRAM",
+            "• 解质押后您将接收{output_amount} GRAM",
             "• 您的解质押请求将在{hours}小时内处理",
-            "• 不过，您现在可以将{symbol}兑换为TON，但接收的会更少"
+            "• 不过，您现在可以将{symbol}兑换为GRAM，但接收的会更少"
         ],
         "tooltip_now": [
-            "• 解质押{symbol}可以稍微多接收一些TON",
-            "• 解质押后您将接收{output_amount} TON"
+            "• 解质押{symbol}可以稍微多接收一些GRAM",
+            "• 解质押后您将接收{output_amount} GRAM"
         ]
     },
     "dexButton": {
         "poolNotFound": "未找到流动性池",
         "temporarilyUnavailable": "暂时不可用",
         "connectWallet": "连接钱包",
-        "notEnoughGas": "TON不足以支付Gas费用",
+        "notEnoughGas": "GRAM不足以支付Gas费用",
         "highPriceImpact": "价格影响过高",
         "notEnough": "余额不足",
         "enterAmount": "输入金额",
@@ -242,7 +242,7 @@
         },
         "fee": {
             "name": "区块链费用",
-            "text": "最多 {gasFee} TON",
+            "text": "最多 {gasFee} GRAM",
             "integrator": "集成商费用"
         },
         "mev": {
@@ -586,7 +586,7 @@
         "yourStake": "您的质押",
         "restakeInfo": "您可以将质押位置延长至",
         "fee": "区块链费用",
-        "feeInfo": "最高0.510 TON",
+        "feeInfo": "最高0.510 GRAM",
         "showDetails": "展览详情",
         "hideDetails": "隐藏详细信息",
         "showSteps": "显示步骤",
@@ -1130,8 +1130,8 @@
                 "title": "MEV 保护",
                 "description": "在99%的情况下保护您的交换免受MEV攻击。",
                 "description2": "折扣！",
-                "oldPrice": "原价：0.5 TON",
-                "newPrice": "新价：每次分割 0.25 TON"
+                "oldPrice": "原价：0.5 GRAM",
+                "newPrice": "新价：每次分割 0.25 GRAM"
             },
             "second": {
                 "title": "多跳交换",
@@ -1354,7 +1354,7 @@
         "descriptionEVAA": "EVAA 是 TON 上的 Telegram 原生流动性协议，通过超额抵押贷款获取收益或借款。",
         "descriptionCoffin": "Coffin 让您从减弱炒作中获利。使用隔离借贷市场做空 TON 迷因币。",
         "descriptionBidask": "Bidask 是一个基于 CLMM 的去中心化交易所，构建在 TON 区块链上。该协议针对高速度、可扩展性和效率进行了优化。",
-        "descriptionDaolama": "使用您的 NFT 作为抵押品，即可立即获得 TON。"
+        "descriptionDaolama": "使用您的 NFT 作为抵押品，即可立即获得 GRAM。"
     },
     "smart": {
         "desc": "我们使用神经网络和先进的算法来设置最优设置。",

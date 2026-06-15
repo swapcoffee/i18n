@@ -93,7 +93,7 @@
     "stakeButton": {
         "stake": "Staker",
         "tooltip": [
-            "• Vous pouvez staker vos TON et recevoir {output_amount} {symbol}",
+            "• Vous pouvez staker vos GRAM et recevoir {output_amount} {symbol}",
             "• De plus, en stakant, vous êtes éligible pour recevoir des récompenses"
         ]
     },
@@ -101,21 +101,21 @@
         "unstake": "Désengager dans {hours}h",
         "unstakeNow": "Désengager maintenant",
         "tooltip_later": [
-            "• Vous pouvez recevoir légèrement plus de TON en désengageant {symbol}",
-            "• En désengageant, vous recevrez {output_amount} TON",
+            "• Vous pouvez recevoir légèrement plus de GRAM en désengageant {symbol}",
+            "• En désengageant, vous recevrez {output_amount} GRAM",
             "• Votre demande de désengagement sera traitée dans {hours} heures",
-            "• Cependant, vous pouvez échanger votre {symbol} contre des TON dès maintenant, mais vous recevrez moins"
+            "• Cependant, vous pouvez échanger votre {symbol} contre des GRAM dès maintenant, mais vous recevrez moins"
         ],
         "tooltip_now": [
-            "• Vous pouvez recevoir légèrement plus de TON en désengageant {symbol}",
-            "• En désengageant, vous recevrez {output_amount} TON"
+            "• Vous pouvez recevoir légèrement plus de GRAM en désengageant {symbol}",
+            "• En désengageant, vous recevrez {output_amount} GRAM"
         ]
     },
     "dexButton": {
         "poolNotFound": "Pools de liquidité introuvables",
         "temporarilyUnavailable": "Temporairement indisponible",
         "connectWallet": "Connecter le portefeuille",
-        "notEnoughGas": "Pas assez de TON pour les frais",
+        "notEnoughGas": "Pas assez de GRAM pour les frais",
         "highPriceImpact": "Impact sur le prix trop élevé",
         "notEnough": "Solde insuffisant",
         "enterAmount": "Entrer un montant",
@@ -244,7 +244,7 @@
         },
         "fee": {
             "name": "Frais de blockchain",
-            "text": "Jusqu'à {gasFee} TON",
+            "text": "Jusqu'à {gasFee} GRAM",
             "integrator": "Frais d'intégrateur"
         },
         "mev": {
@@ -588,7 +588,7 @@
         "yourStake": "Votre stake",
         "restakeInfo": "Vous pouvez prolonger la position de staking jusqu'à",
         "fee": "Frais de la blockchain",
-        "feeInfo": "Jusqu'à 0,510 TON",
+        "feeInfo": "Jusqu'à 0,510 GRAM",
         "showDetails": "Afficher les détails",
         "hideDetails": "Masquer les détails",
         "showSteps": "Afficher Les Étapes",
@@ -1131,8 +1131,8 @@
                 "title": "Protection MEV",
                 "description": "Protégez vos échanges contre les attaques MEV dans 99 % des cas.",
                 "description2": "Réduction !",
-                "oldPrice": "Ancien : 0,5 TON",
-                "newPrice": "Nouveau : 0,25 TON par fractionnement."
+                "oldPrice": "Ancien : 0,5 GRAM",
+                "newPrice": "Nouveau : 0,25 GRAM par fractionnement."
             },
             "second": {
                 "title": "Échanges multi-hop",
@@ -1355,7 +1355,7 @@
         "descriptionEVAA": "EVAA est un protocole de liquidité natif de Telegram sur TON pour gagner ou emprunter avec des prêts sur-collatéralisés.",
         "descriptionCoffin": "Coffin vous permet de profiter de la chute des effets de mode. Shortez les memecoins TON en utilisant des marchés de prêt isolés.",
         "descriptionBidask": "Bidask est un DEX basé sur CLMM construit sur la blockchain TON. Le protocole est optimisé pour la vitesse, l'évolutivité et l'efficacité.",
-        "descriptionDaolama": "Utilisez votre NFT comme garantie pour obtenir instantanément TON."
+        "descriptionDaolama": "Utilisez votre NFT comme garantie pour obtenir instantanément GRAM."
     },
     "smart": {
         "desc": "Nous utilisons des réseaux neuronaux et des algorithmes avancés pour définir les paramètres les plus optimaux.",

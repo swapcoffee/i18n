@@ -93,7 +93,7 @@
     "stakeButton": {
         "stake": "Stake",
         "tooltip": [
-            "• You can stake your TON and receive {output_amount} {symbol}",
+            "• You can stake your GRAM and receive {output_amount} {symbol}",
             "• Moreover, by staking you are eligible to receive rewards"
         ]
     },
@@ -101,21 +101,21 @@
         "unstake": "Unstake in {hours}h",
         "unstakeNow": "Unstake now",
         "tooltip_later": [
-            "• You can receive slightly more TON by unstaking {symbol}",
-            "• By unstaking you will receive {output_amount} TON",
+            "• You can receive slightly more GRAM by unstaking {symbol}",
+            "• By unstaking you will receive {output_amount} GRAM",
             "• Your unstake request will be processed in {hours} hours",
-            "• However, you can swap your {symbol} for TON right now, but you will receive less"
+            "• However, you can swap your {symbol} for GRAM right now, but you will receive less"
         ],
         "tooltip_now": [
-            "• You can receive slightly more TON by unstaking {symbol}",
-            "• By unstaking you will receive {output_amount} TON"
+            "• You can receive slightly more GRAM by unstaking {symbol}",
+            "• By unstaking you will receive {output_amount} GRAM"
         ]
     },
     "dexButton": {
         "poolNotFound": "Liquidity pools not found",
         "temporarilyUnavailable": "Temporarily unavailable",
         "connectWallet": "Connect Wallet",
-        "notEnoughGas": "Not enough TON for gas",
+        "notEnoughGas": "Not enough GRAM for gas",
         "highPriceImpact": "Price impact too high",
         "notEnough": "Insufficient balance",
         "enterAmount": "Enter amount",
@@ -244,7 +244,7 @@
         },
         "fee": {
             "name": "Blockchain fee",
-            "text": "Up to {gasFee} TON",
+            "text": "Up to {gasFee} GRAM",
             "integrator": "Integrator fee"
         },
         "mev": {
@@ -588,7 +588,7 @@
         "yourStake": "Your stake",
         "restakeInfo": "You can extend the stake position for up to",
         "fee": "Blockchain fee",
-        "feeInfo": "Up to 0.510 TON",
+        "feeInfo": "Up to 0.510 GRAM",
         "showDetails": "Show details",
         "hideDetails": "Hide details",
         "showSteps": "Show Steps",
@@ -1132,8 +1132,8 @@
                 "title": "MEV Protect",
                 "description": "Protect your swaps from MEV attacks in 99% cases.",
                 "description2": "Discount!",
-                "oldPrice": "Old: 0.5 TON",
-                "newPrice": "New: 0.25 TON per split."
+                "oldPrice": "Old: 0.5 GRAM",
+                "newPrice": "New: 0.25 GRAM per split."
             },
             "second": {
                 "title": "Multi-hop swaps",
@@ -1361,7 +1361,7 @@
         "descriptionEVAA": "EVAA is a Telegram-native liquidity protocol on TON for earning or borrowing with overcollateralized loans.",
         "descriptionCoffin": "Coffin lets you profit from fading hype. Short TON memecoins using isolated lending markets.",
         "descriptionBidask": "Bidask is a CLMM-based DEX built on the TON blockchain. The protocol is optimized for high speed, scalability and efficiency.",
-        "descriptionDaolama": "Use your NFT as collateral to instantly get TON."
+        "descriptionDaolama": "Use your NFT as collateral to instantly get GRAM."
     },
     "smart": {
         "desc": "We use neural networks and advanced algorithms to set the most optimal settings.",
