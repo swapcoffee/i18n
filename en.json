@@ -1777,6 +1777,7 @@
                 "trades": "Trades",
                 "empty": "No traders for this period",
                 "error": "Failed to load traders",
+                "showTrades": "Show this wallet's trades",
                 "windows": {
                     "24h": "24h",
                     "7d": "7d",

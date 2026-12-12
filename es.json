@@ -1772,6 +1772,7 @@
                 "trades": "Operaciones",
                 "empty": "No hay traders en este periodo",
                 "error": "No se pudieron cargar los traders",
+                "showTrades": "Mostrar las operaciones de esta billetera",
                 "windows": {
                     "24h": "24h",
                     "7d": "7d",

@@ -1771,6 +1771,7 @@
                 "trades": "Transactions",
                 "empty": "Aucun trader sur cette période",
                 "error": "Échec du chargement des traders",
+                "showTrades": "Afficher les transactions de ce portefeuille",
                 "windows": {
                     "24h": "24h",
                     "7d": "7j",
