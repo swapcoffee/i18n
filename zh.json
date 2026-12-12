@@ -1606,6 +1606,12 @@
                     "adminValue": "无 · 协议级资产",
                     "tvl": "DEX 聚合 TVL",
                     "tvlValue": "{tvl} · {n} 个池",
+                    "rowHints": {
+                        "standard": "GRAM 是 TON 区块链的原生币，而非 jetton 合约",
+                        "admin": "没有合约所有者可以增发、冻结或更改该币",
+                        "tvl": "各 DEX 上 GRAM 池中锁定的价值",
+                        "tax": "转账和交易不收取任何费用"
+                    },
                     "tax": "转账 / 交易税",
                     "taxValue": "买入 0% / 卖出 0%"
                 },
@@ -1619,6 +1625,14 @@
                 "lpLocked": "LP 已锁定",
                 "honeypot": "貔貅盘：卖出税过高，评分已被封顶",
                 "fixed": "该评分由人工验证设定",
+                "rowHints": {
+                    "trust": "swap.coffee 信任评分，0 到 100",
+                    "verification": "swap.coffee 是否已验证该代币",
+                    "mintable": "是否仍可增发新代币",
+                    "admin": "谁控制该 jetton 合约。若权限已放弃，则无人能修改它",
+                    "top10": "前 10 大钱包持有的供应量占比",
+                    "lpLocked": "已销毁或锁定的池流动性占比"
+                },
                 "taxCut": "评分因买入/卖出税而降低（x{multiplier}）",
                 "factors": {
                     "LIQUIDITY": "流动性",
@@ -1755,7 +1769,12 @@
                 "sellVolume": "卖出",
                 "trades": "交易笔数",
                 "empty": "该时段内无交易者",
-                "error": "交易者加载失败"
+                "error": "交易者加载失败",
+                "windows": {
+                    "24h": "24小时",
+                    "7d": "7天",
+                    "30d": "30天"
+                }
             }
         }
     },

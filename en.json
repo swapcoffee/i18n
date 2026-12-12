@@ -1613,6 +1613,12 @@
                     "adminValue": "None · protocol-level asset",
                     "tvl": "Aggregated DEX TVL",
                     "tvlValue": "{tvl} · {n} pools",
+                    "rowHints": {
+                        "standard": "GRAM is the TON blockchain's own coin, not a jetton contract",
+                        "admin": "No contract owner can mint, freeze or change the coin",
+                        "tvl": "Value locked in GRAM pools across DEXes",
+                        "tax": "No fee is taken on transfers or trades"
+                    },
                     "tax": "Transfer / trade tax",
                     "taxValue": "0% buy / 0% sell"
                 },
@@ -1626,6 +1632,14 @@
                 "lpLocked": "LP locked",
                 "honeypot": "Honeypot: the sell tax is too high, the score is capped",
                 "fixed": "The score is set by manual verification",
+                "rowHints": {
+                    "trust": "swap.coffee trust score from 0 to 100",
+                    "verification": "Whether swap.coffee has verified this token",
+                    "mintable": "Whether new tokens can still be minted",
+                    "admin": "Who controls the jetton contract. Renounced means nobody can change it",
+                    "top10": "Share of the supply held by the 10 largest wallets",
+                    "lpLocked": "Share of pool liquidity that is burned or locked"
+                },
                 "taxCut": "The score is reduced by the buy/sell tax (x{multiplier})",
                 "factors": {
                     "LIQUIDITY": "Liquidity",
@@ -1762,7 +1776,12 @@
                 "sellVolume": "Sold",
                 "trades": "Trades",
                 "empty": "No traders for this period",
-                "error": "Failed to load traders"
+                "error": "Failed to load traders",
+                "windows": {
+                    "24h": "24h",
+                    "7d": "7d",
+                    "30d": "30d"
+                }
             }
         }
     },

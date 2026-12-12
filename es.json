@@ -1608,6 +1608,12 @@
                     "adminValue": "Ninguno · activo a nivel de protocolo",
                     "tvl": "TVL agregado en DEX",
                     "tvlValue": "{tvl} · {n} pools",
+                    "rowHints": {
+                        "standard": "GRAM es la moneda propia de la blockchain TON, no un contrato de jetton",
+                        "admin": "Ningún propietario de contrato puede emitir, congelar o modificar la moneda",
+                        "tvl": "Valor bloqueado en los pools de GRAM en todos los DEX",
+                        "tax": "No se cobra comisión por transferencias ni operaciones"
+                    },
                     "tax": "Impuesto de transferencia / trading",
                     "taxValue": "0% compra / 0% venta"
                 },
@@ -1621,6 +1627,14 @@
                 "lpLocked": "LP bloqueado",
                 "honeypot": "Honeypot: el impuesto de venta es demasiado alto, la puntuación está limitada",
                 "fixed": "La puntuación se fija por verificación manual",
+                "rowHints": {
+                    "trust": "Puntuación de confianza de swap.coffee de 0 a 100",
+                    "verification": "Si swap.coffee ha verificado este token",
+                    "mintable": "Si todavía se pueden emitir nuevos tokens",
+                    "admin": "Quién controla el contrato del jetton. Si los derechos se renunciaron, nadie puede cambiarlo",
+                    "top10": "Parte del suministro en manos de las 10 mayores billeteras",
+                    "lpLocked": "Parte de la liquidez de los pools quemada o bloqueada"
+                },
                 "taxCut": "La puntuación se reduce por el impuesto de compra/venta (x{multiplier})",
                 "factors": {
                     "LIQUIDITY": "Liquidez",
@@ -1757,7 +1771,12 @@
                 "sellVolume": "Vendido",
                 "trades": "Operaciones",
                 "empty": "No hay traders en este periodo",
-                "error": "No se pudieron cargar los traders"
+                "error": "No se pudieron cargar los traders",
+                "windows": {
+                    "24h": "24h",
+                    "7d": "7d",
+                    "30d": "30d"
+                }
             }
         }
     },

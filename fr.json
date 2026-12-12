@@ -1607,6 +1607,12 @@
                     "adminValue": "Aucun · actif au niveau du protocole",
                     "tvl": "TVL DEX agrégée",
                     "tvlValue": "{tvl} · {n} pools",
+                    "rowHints": {
+                        "standard": "GRAM est la monnaie native de la blockchain TON, pas un contrat de jetton",
+                        "admin": "Aucun propriétaire de contrat ne peut émettre, geler ou modifier la monnaie",
+                        "tvl": "Valeur bloquée dans les pools GRAM sur tous les DEX",
+                        "tax": "Aucun frais sur les transferts ou les échanges"
+                    },
                     "tax": "Taxe de transfert / trading",
                     "taxValue": "0% achat / 0% vente"
                 },
@@ -1620,6 +1626,14 @@
                 "lpLocked": "LP bloqués",
                 "honeypot": "Honeypot : la taxe de vente est trop élevée, le score est plafonné",
                 "fixed": "Le score est fixé par vérification manuelle",
+                "rowHints": {
+                    "trust": "Score de confiance swap.coffee de 0 à 100",
+                    "verification": "Si swap.coffee a vérifié ce token",
+                    "mintable": "Si de nouveaux tokens peuvent encore être émis",
+                    "admin": "Qui contrôle le contrat du jetton. Si les droits sont renoncés, personne ne peut le modifier",
+                    "top10": "Part de l'offre détenue par les 10 plus gros portefeuilles",
+                    "lpLocked": "Part de la liquidité des pools brûlée ou verrouillée"
+                },
                 "taxCut": "Le score est réduit par la taxe d'achat/vente (x{multiplier})",
                 "factors": {
                     "LIQUIDITY": "Liquidité",
@@ -1756,7 +1770,12 @@
                 "sellVolume": "Vendu",
                 "trades": "Transactions",
                 "empty": "Aucun trader sur cette période",
-                "error": "Échec du chargement des traders"
+                "error": "Échec du chargement des traders",
+                "windows": {
+                    "24h": "24h",
+                    "7d": "7j",
+                    "30d": "30j"
+                }
             }
         }
     },
