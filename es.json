@@ -2616,6 +2616,7 @@
             "title": "Historial de wallet y DeFi",
             "tracked": "{tracked} de {total} rastreado",
             "trackedAll": "100% del saldo rastreado",
+            "coverage": "{percent}% cubierto",
             "trackedHint": "La curva histórica abarca los tokens de la wallet, los tokens LP y las posiciones DeFi. El historial de {untracked} en posiciones no se rastrea en la cadena: se dibujan con su tamaño actual durante todo el periodo. Los NFT ({nft}) se muestran por separado en Patrimonio neto total.",
             "trackedAllHint": "La curva histórica abarca los tokens de la wallet, los tokens LP y las posiciones DeFi, y termina en el total Wallet + DeFi. El valor pasado de una posición es lo que se depositó en ella, a los precios de cada momento. Los NFT ({nft}) se muestran por separado en Patrimonio neto total.",
             "since": "Historial desde {date}"

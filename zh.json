@@ -2614,6 +2614,7 @@
             "title": "钱包与 DeFi 历史",
             "tracked": "已追踪 {tracked} / {total}",
             "trackedAll": "已追踪 100% 的余额",
+            "coverage": "覆盖 {percent}%",
             "trackedHint": "历史曲线涵盖钱包代币、LP 代币和 DeFi 持仓。持仓中 {untracked} 的历史未在链上追踪：整个时段内均按今天的规模绘制。NFT（{nft}）在总净资产中单独显示。",
             "trackedAllHint": "历史曲线涵盖钱包代币、LP 代币和 DeFi 持仓，终点为钱包 + DeFi 总额。持仓的历史价值即存入金额，按每个时刻的价格计算。NFT（{nft}）在总净资产中单独显示。",
             "since": "历史自 {date} 起"

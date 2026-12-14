@@ -2621,6 +2621,7 @@
             "title": "Wallet & DeFi History",
             "tracked": "{tracked} of {total} tracked",
             "trackedAll": "100% of balance tracked",
+            "coverage": "{percent}% coverage",
             "trackedHint": "Historical curve covers wallet tokens, LP tokens and DeFi positions. The history of {untracked} in positions is not traced on-chain: they are drawn at today's size for the whole period. NFTs ({nft}) are shown separately in Total Net Worth.",
             "trackedAllHint": "Historical curve covers wallet tokens, LP tokens and DeFi positions, and ends at the Wallet + DeFi total. The past value of a position is what was deposited into it, at the prices of each moment. NFTs ({nft}) are shown separately in Total Net Worth.",
             "since": "History since {date}"
