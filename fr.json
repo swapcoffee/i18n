@@ -2147,5 +2147,760 @@
             "minDeposit": "Dépôt minimum",
             "warning": "Envoyez uniquement des {symbol} sur {chain}. Les dépôts inférieurs à {min} attendent que le total l'atteigne."
         }
+    },
+    "portfolio": {
+        "qr": {
+            "button": "QR code du wallet",
+            "title": "QR du wallet",
+            "image": "QR code de l'adresse du wallet",
+            "network": "Réseau TON",
+            "download": "Télécharger en PNG",
+            "paint": "Appuyez au centre ou glissez pour peindre",
+            "tooLong": "Ce contenu est trop long pour un QR code."
+        },
+        "title": "Portefeuille",
+        "loading": "Chargement…",
+        "retry": "Réessayer",
+        "connect": "Connecter un wallet",
+        "lookup": "Ouvrir",
+        "myWallet": "Mon wallet",
+        "copy": "Copier l'adresse",
+        "copied": "Copié",
+        "change24h": "24h",
+        "unrealized": "PnL latent",
+        "realized": "PnL réalisé",
+        "pnlSince": "Selon les trades DEX de ce wallet depuis le {date}. Les tokens reçus par transfert n'ont pas de prix d'entrée.",
+        "pnlHint": "Calculé à partir des trades DEX de ce wallet. Il n'y a pas encore de trades.",
+        "warning": "Chargement impossible : {parts}. Les totaux peuvent être inférieurs à la réalité.",
+        "warnings": {
+            "positions": "positions DeFi",
+            "staking": "staking",
+            "orders": "ordres ouverts",
+            "pnl": "PnL"
+        },
+        "allocationTitle": "Répartition",
+        "placements": {
+            "wallet": "Wallet",
+            "staking": "Staking",
+            "liquidity": "Pools de liquidité",
+            "lending": "Prêts",
+            "vault": "Vaults",
+            "orders": "Ordres ouverts",
+            "nft": "NFT"
+        },
+        "categories": {
+            "base": "Actif de base",
+            "stable": "Stablecoins",
+            "lst": "Staking liquide",
+            "lp": "Tokens LP",
+            "meme": "Memes",
+            "protocol": "Protocoles",
+            "infra": "Infrastructure",
+            "other": "Autres"
+        },
+        "tags": {
+            "base": "Base",
+            "stable": "Stable",
+            "lst": "LST",
+            "lp": "LP",
+            "meme": "Meme",
+            "protocol": "Protocole",
+            "infra": "Infra",
+            "other": "Autre"
+        },
+        "state": {
+            "disconnected": {
+                "title": "Connectez ou recherchez un wallet TON",
+                "text": "Connectez votre wallet pour suivre vos soldes, vos rendements DeFi et votre PnL DEX, ou consultez n'importe quelle adresse TON en lecture seule.",
+                "search": "Rechercher un wallet"
+            },
+            "zero": {
+                "title": "Aucune activité sur ce wallet",
+                "text": "Ce wallet a un solde nul et n'a encore ni tokens, ni positions DeFi, ni NFT, ni transactions sur TON."
+            }
+        },
+        "tabs": {
+            "overview": "Aperçu",
+            "tokens": "Tokens",
+            "defi": "DeFi",
+            "nfts": "NFT",
+            "history": "Historique",
+            "earn": "Gains",
+            "analytics": "Analyses"
+        },
+        "periods": {
+            "1d": "1J",
+            "7d": "7J",
+            "30d": "30J",
+            "90d": "90J",
+            "1y": "1A",
+            "all": "Tout"
+        },
+        "history": {
+            "empty": "Historique insuffisant pour afficher un graphique",
+            "unavailable": "L'historique de la valeur est temporairement indisponible",
+            "truncated": "L'historique du wallet est long : le graphique commence le {date}.",
+            "syncing": "L'historique du wallet est encore en cours de chargement : le graphique remontera bientôt plus loin."
+        },
+        "tokens": {
+            "asset": "Token",
+            "price": "Prix",
+            "balance": "Solde",
+            "value": "Valeur",
+            "entry": "Entrée moy.",
+            "pnl": "PnL",
+            "swap": "Swap",
+            "empty": "Aucun token sur ce wallet",
+            "emptyHint": "Les soldes, les prix et la performance d'entrée DEX apparaîtront ici dès que des tokens arriveront à cette adresse.",
+            "partial": "{percent} % du solde",
+            "partialHint": "Seule cette part du solde a été achetée sur des DEX. Le reste est arrivé par transfert et n'a pas de prix d'entrée.",
+            "noEntryHint": "Le token n'a pas été acheté sur des DEX depuis ce wallet, il n'a donc pas de prix d'entrée.",
+            "closed": "Positions clôturées",
+            "realizedTotal": "Réalisé {value}",
+            "bought": "Acheté",
+            "sold": "Vendu",
+            "trades": "Trades",
+            "lastTrade": "Dernier trade",
+            "realized": "PnL réalisé",
+            "search": "Rechercher un token",
+            "clearSearch": "Effacer la recherche",
+            "hideSmall": "Masquer <$1",
+            "categoriesLabel": "Catégories :",
+            "categoriesTitle": "Catégories",
+            "allCategories": "Toutes",
+            "categoriesCount": "{count} catégories",
+            "clear": "Effacer ({count})",
+            "dustHidden": "{count} token poussière masqué (<$1) | {count} tokens poussière masqués (<$1)",
+            "showAll": "Tout afficher",
+            "profit": "Profit",
+            "loss": "Perte",
+            "yield": "Rendement",
+            "showing": "{shown} affichés sur {total}",
+            "resetFilters": "Réinitialiser les filtres",
+            "nothingFound": "Aucun token ne correspond aux filtres"
+        },
+        "positions": {
+            "empty": "Aucune position DeFi ni ordre ouvert",
+            "apr": "APR",
+            "unlock": "Déblocage",
+            "value": "Valeur",
+            "idle": "Vos {value} dorment dans votre wallet.",
+            "emptyHint": "Stakez des GRAM, prêtez sur EVAA ou fournissez de la liquidité sur Coffee DEX pour commencer à générer un rendement passif.",
+            "emptyZero": "Les positions de staking, de prêt et de liquidité détenues par cette adresse apparaîtront ici.",
+            "explore": "Explorer les pools de rendement",
+            "deployed": "Total déployé",
+            "active": "{count} position active | {count} positions actives",
+            "yearly": "Rendement annuel est.",
+            "avgApr": "{apr} d'APR moy.",
+            "variable": "Variable",
+            "nextUnlock": "Prochain déblocage",
+            "flexible": "Flexible",
+            "noLocks": "Aucune position verrouillée",
+            "search": "Rechercher une position ou un protocole",
+            "addYield": "+ Ajouter du rendement",
+            "nothingFound": "Aucune position DeFi ne correspond aux filtres actuels.",
+            "position": "Position",
+            "protocol": "Protocole",
+            "title": "Position DeFi",
+            "positionValue": "Valeur de la position",
+            "onChain": "Actif on-chain",
+            "poolShare": "{share} du pool",
+            "yieldApr": "Rendement / APR",
+            "perYear": "{value}/an",
+            "tvl": "TVL du pool",
+            "status": "Statut / Déblocage",
+            "unlockIn": "Déblocage dans {count} jour | Déblocage dans {count} jours",
+            "verified": "Pool vérifié",
+            "openPool": "Ouvrir le pool",
+            "openStaking": "Ouvrir le staking",
+            "explorer": "Explorateur"
+        },
+        "kinds": {
+            "liquidity": "Liquidité",
+            "liquid_staking": "Staking liquide",
+            "lending": "Prêt",
+            "vault": "Vault",
+            "staking": "Staking"
+        },
+        "orders": {
+            "title": "Ordres ouverts",
+            "limit": "Ordre limite",
+            "dca": "DCA",
+            "vca": "VCA",
+            "left": "Reste à swapper",
+            "accumulated": "Déjà acheté",
+            "order": "Ordre",
+            "created": "Créé"
+        },
+        "nfts": {
+            "count": "NFT",
+            "estimated": "Valeur estimée",
+            "noCollection": "Aucune collection",
+            "onSale": "En vente",
+            "floor": "Floor",
+            "noFloor": "Pas d'estimation",
+            "empty": "Aucun NFT sur ce wallet",
+            "emptyHint": "Les Telegram Usernames, les Anonymous Numbers et les objets de collection TON détenus par cette adresse apparaîtront ici avec les estimations de floor Getgems.",
+            "emptyZero": "Les Telegram Usernames, les Anonymous Numbers et les objets de collection TON détenus par cette adresse apparaîtront ici.",
+            "valuedOnly": "Estimés uniquement",
+            "withPrice": "Avec un prix",
+            "ofTotal": "sur {count}",
+            "collectionsCount": "{count} collection | {count} collections",
+            "sorts": {
+                "value": "Valeur",
+                "count": "Nombre"
+            },
+            "showing": "{shown} NFT affichés sur {count} dans la collection.",
+            "verified": "Collection vérifiée",
+            "valuation": "Évaluation",
+            "byFloor": "selon le floor de la collection",
+            "byPurchase": "selon le prix d'achat",
+            "status": "Statut",
+            "inWallet": "Dans le wallet",
+            "getgems": "Voir sur Getgems",
+            "address": "Adresse",
+            "unavailable": "Les NFT sont temporairement indisponibles",
+            "truncated": "Le wallet détient plus de NFT que ceux affichés ici.",
+            "note": "L'évaluation utilise les floors Getgems pour les collections vérifiées, ou le prix d'achat du wallet en l'absence de floor. Cliquez sur un objet pour l'inspecter.",
+            "search": "Rechercher un NFT ou une collection",
+            "views": {
+                "collections": "Collections",
+                "items": "Tous les NFT"
+            },
+            "nothingFound": "Aucun résultat",
+            "showMore": "En afficher {count} de plus",
+            "bought": "Acheté",
+            "boughtHint": "La collection n'a pas de floor : le NFT est donc évalué au prix payé par ce wallet."
+        },
+        "activity": {
+            "tx": {
+                "status": "Statut",
+                "confirmed": "Confirmée",
+                "spam": "Spam · N'ouvrez pas les liens du mémo",
+                "category": "Catégorie",
+                "to": "À",
+                "from": "De",
+                "route": "Route",
+                "splits": "{count} split | {count} splits",
+                "memo": "Mémo",
+                "transaction": "Transaction | Transactions",
+                "copy": "Copier le hash de la tx",
+                "tonviewer": "Voir sur Tonviewer"
+            },
+            "filters": {
+                "all": "Tout",
+                "swap": "Swaps",
+                "transfer": "Transferts",
+                "nft": "NFT",
+                "defi": "DeFi",
+                "failed": "Échecs"
+            },
+            "types": {
+                "swap": "Swap",
+                "send": "Envoyé",
+                "receive": "Reçu",
+                "nft_send": "NFT envoyé",
+                "nft_receive": "NFT reçu",
+                "nft_purchase": "Achat de NFT",
+                "stake": "Staking",
+                "unstake": "Désengagement",
+                "deposit": "Dépôt",
+                "withdraw": "Retrait",
+                "claim": "Réclamation",
+                "liquidity_add": "Liquidité ajoutée",
+                "liquidity_remove": "Liquidité retirée",
+                "mint": "Mint",
+                "burn": "Burn",
+                "contract_call": "Appel de contrat",
+                "other": "Opération"
+            },
+            "kinds": {
+                "mev_protection": "Protection MEV swap.coffee",
+                "strategy_wallet": "Wallet d'ordres swap.coffee",
+                "swap_router": "Routeur swap.coffee",
+                "coffee_staking": "Staking swap.coffee"
+            },
+            "today": "Aujourd'hui",
+            "yesterday": "Hier",
+            "to": "vers",
+            "from": "de",
+            "failed": "Échec",
+            "pending": "En attente",
+            "smartMode": "Smart Mode",
+            "mevProtected": "Protection MEV",
+            "partlyFailed": "Splits échoués : {count}",
+            "more": "Afficher plus",
+            "empty": "Aucune activité enregistrée pour l'instant",
+            "emptyHint": "Les swaps, transferts et activités DeFi de ce wallet apparaîtront ici une fois les transactions confirmées.",
+            "unavailable": "L'historique est temporairement indisponible",
+            "showSpam": "Afficher le spam",
+            "spam": "Spam",
+            "search": "Rechercher un token, une adresse ou un mémo",
+            "searchHint": "Recherche dans la partie chargée de l'historique",
+            "nothingFound": "Aucune activité ne correspond à ce filtre.",
+            "explorer": "Ouvrir dans l'explorateur",
+            "export": "Exporter en CSV",
+            "exportHint": "Télécharger la partie chargée de l'historique au format CSV"
+        },
+        "privacy": {
+            "hide": "Masquer les soldes",
+            "show": "Afficher les soldes",
+            "toastHidden": "Soldes masqués",
+            "toastVisible": "Soldes visibles",
+            "hidden": "Masqué"
+        },
+        "earn": {
+            "lead": "Les pools où les tokens inactifs de ce wallet pourraient travailler. Les revenus sont estimés à l'APR actuel.",
+            "idle": "Vous pouvez déposer",
+            "yearly": "Par an",
+            "monthly": "Par mois",
+            "periodMonth": "1 mois",
+            "allTokens": "Tous les tokens",
+            "noIl": "Sans IL",
+            "bestFit": "Idéal",
+            "allPools": "Les {count} pools {symbol}",
+            "allIdle": "Tous les tokens inactifs",
+            "otherIdle": "Autres tokens inactifs",
+            "onlyLp": "{tokens} ne correspondent qu'à des pools de liquidité (masqués par le filtre Sans IL).",
+            "showLp": "Afficher les pools LP",
+            "noSingle": "Aucun pool mono-actif pour {symbol} dans Rendement",
+            "noSingleHint": "{symbol} correspond à {count} pool de liquidité (masqué par le filtre Sans IL). | {symbol} correspond à {count} pools de liquidité (masqués par le filtre Sans IL).",
+            "showLpCount": "Afficher {count} pool LP | Afficher {count} pools LP",
+            "empty": "Rien dans Gains pour l'instant",
+            "emptyHint": "Choisissez un pool et fournissez de la liquidité pour gagner des frais de trading et du rendement sur TON.",
+            "deployed": "Plus aucun token inactif à déployer",
+            "deployedHint": "Le solde de votre wallet travaille déjà dans la DeFi. Ouvrez Rendement pour fournir de la liquidité à un autre pool.",
+            "small": "Aucune suggestion pour l'instant",
+            "smallHint": "Des pools apparaissent ici pour les tokens du wallet dont le solde est assez important. Ouvrez Rendement pour choisir un pool vous-même.",
+            "smallHintDefi": "Des pools apparaissent ici pour les tokens du wallet dont le solde est assez important. Votre liquidité et votre staking se trouvent dans l'onglet DeFi.",
+            "provide": "Fournir de la liquidité",
+            "explore": "Explorer tous les pools dans Rendement",
+            "unavailable": "Les options de gains sont temporairement indisponibles",
+            "note": "L'APR évolue dans le temps et n'est pas garanti. Les pools de liquidité comportent un risque de perte impermanente."
+        },
+        "wallets": {
+            "button": "Carnet d'adresses",
+            "title": "Carnet d'adresses",
+            "address": "Adresse du wallet",
+            "addressPlaceholder": "UQ… ou EQ…",
+            "label": "Libellé",
+            "labelPlaceholder": "ex. Cold wallet, Baleine n°1",
+            "own": "C'est mon wallet",
+            "ownHint": "Il apparaîtra dans le sélecteur de wallet du portefeuille",
+            "ownBadge": "Le mien",
+            "active": "Actif",
+            "add": "Ajouter l'adresse",
+            "save": "Enregistrer",
+            "cancel": "Annuler",
+            "open": "Ouvrir",
+            "edit": "Modifier",
+            "remove": "Supprimer",
+            "saved": "Adresses enregistrées",
+            "empty": "Aucune adresse enregistrée. Ajoutez un wallet ci-dessus.",
+            "invalidAddress": "Cela ne ressemble pas à une adresse TON",
+            "labelAddress": "Nommer cette adresse"
+        },
+        "bar": {
+            "sweep": "Balayer la poussière",
+            "watching": "Suivi",
+            "save": "Ajouter aux favoris",
+            "saved": "Dans les favoris",
+            "mine": "Le mien",
+            "watch": "Suivre",
+            "more": "Plus d'actions"
+        },
+        "share": "Partager",
+        "shareHint": "Partager ce portefeuille",
+        "shared": "Lien copié",
+        "search": {
+            "open": "Ouvrir le portefeuille du wallet"
+        },
+        "netWorth": "Patrimoine net",
+        "overview": {
+            "topHoldings": "Principaux actifs",
+            "asset": "Actif / Position",
+            "source": "Source",
+            "yield": "Rendement / 24h",
+            "unlocks": "Déblocage {date}",
+            "performance": "Performance et rendement",
+            "openTracked": "Ouvertes suivies DEX",
+            "dexTrades": "{count} trade DEX | {count} trades DEX",
+            "closedPartial": "Clôturées + partielles",
+            "noClosed": "Aucun trade clôturé",
+            "passive": "Revenu passif",
+            "perYear": "Est. par an",
+            "idleWallet": "Wallet inactif",
+            "signals": "Signaux du wallet",
+            "since": "Trades DEX depuis",
+            "activity": "Activité DEX {year}",
+            "venue": "Plateforme préférée",
+            "coffeeShare": "{share} ({swaps} · {mev} MEV)",
+            "explore": "Explorer Rendement",
+            "yieldLink": "Rendement ({count})",
+            "estimate": "Est. {value}/an",
+            "deposit": "Déposer"
+        },
+        "actions": {
+            "swap": "Swap",
+            "earn": "Faire fructifier les tokens"
+        },
+        "tiles": {
+            "positions": "{count} position | {count} positions"
+        },
+        "allocationModes": {
+            "placement": "Emplacement",
+            "categories": "Catégories",
+            "tokens": "Tokens"
+        },
+        "allocation": {
+            "placements": "{count} emplacement | {count} emplacements",
+            "categories": "{count} catégorie | {count} catégories",
+            "tokens": "{count} token | {count} tokens",
+            "positions": "{count} position | {count} positions",
+            "orders": "{count} ordre | {count} ordres",
+            "nfts": "{count} NFT | {count} NFT",
+            "apr": "{apr} APR",
+            "hint": "Survolez un bloc pour voir les positions et le rendement",
+            "hintTouch": "Touchez un bloc pour voir les positions et le rendement",
+            "scanning": "Analyse…",
+            "rescan": "Réanalyser",
+            "dustTokens": "{count} token poussière | {count} tokens poussière",
+            "dustIdle": "{tokens} ({value}) dort. | {tokens} ({value}) dorment."
+        },
+        "highlights": {
+            "title": "Temps forts",
+            "gainer": "Top hausse, 24h",
+            "loser": "Top baisse, 24h",
+            "best": "Meilleure position ouverte",
+            "worst": "Pire position ouverte"
+        },
+        "summary": {
+            "netWorth": "Patrimoine net total",
+            "netWorthHint": "Valeur combinée des positions DeFi ({defi}), des tokens du wallet ({tokens}) et de l'estimation des NFT ({nft}).",
+            "walletTokens": "Tokens du wallet",
+            "unrealized": "PnL latent (DEX)",
+            "tokensCount": "{count} token | {count} tokens",
+            "tradesCount": "{count} trade | {count} trades",
+            "inProfit": "En profit",
+            "inLoss": "En perte"
+        },
+        "chart": {
+            "modes": {
+                "value": "Valeur",
+                "pnl": "PnL",
+                "assets": "Composition",
+                "trading": "Trading"
+            },
+            "breakdowns": {
+                "tokens": "Tokens",
+                "categories": "Catégories"
+            },
+            "captions": {
+                "value": "Variation du solde wallet et DeFi sur {period}",
+                "pnl": "PnL des trades DEX sur {period}",
+                "assets": {
+                    "tokens": "Actifs suivis du wallet et de la DeFi (par tokens)",
+                    "categories": "Actifs suivis du wallet et de la DeFi (par catégories)"
+                },
+                "trading": "Volume de swaps DEX sur {period}"
+            },
+            "notes": {
+                "value": "Le graphique couvre le wallet (tokens et tokens LP) et les positions DeFi, et se termine au total Wallet + DeFi. L'historique du staking swap.coffee, des prêts EVAA et de la liquidité concentrée est reconstitué à partir des dépôts et retraits ; les autres positions sont dessinées à leur taille actuelle. Les NFT n'y figurent pas.",
+                "pnl": "PnL réalisé plus latent des tokens achetés sur des DEX, aux prix de chaque moment. Les tokens reçus par transfert n'ont pas de prix d'entrée et ne sont pas comptés.",
+                "assets": "Ce qui composait la valeur suivie : un token dans le wallet et le même token dans des positions DeFi sont comptés ensemble. Les plus gros tokens de la période sont affichés séparément, les autres sont regroupés dans Autres.",
+                "trading": "Volume des swaps de ce wallet sur tous les DEX. Une route avec plusieurs sauts ou splits compte comme un seul swap."
+            },
+            "noTrades": "Aucun trade DEX sur cette période",
+            "swaps": "{count} swaps",
+            "title": "Historique wallet et DeFi",
+            "tracked": "{tracked} sur {total} suivis",
+            "trackedAll": "100 % du solde suivi",
+            "trackedHint": "La courbe historique couvre les tokens du wallet, les tokens LP et les positions DeFi. L'historique de {untracked} en positions n'est pas tracé on-chain : elles sont dessinées à leur taille actuelle sur toute la période. Les NFT ({nft}) sont affichés séparément dans le patrimoine net total.",
+            "trackedAllHint": "La courbe historique couvre les tokens du wallet, les tokens LP et les positions DeFi, et se termine au total Wallet + DeFi. La valeur passée d'une position correspond à ce qui y a été déposé, aux prix de chaque moment. Les NFT ({nft}) sont affichés séparément dans le patrimoine net total.",
+            "since": "Historique depuis le {date}"
+        },
+        "token": {
+            "close": "Fermer",
+            "closed": "Clôturé · {count} trade DEX | Clôturé · {count} trades DEX",
+            "metrics": {
+                "price": "Prix",
+                "balance": "Solde",
+                "value": "Valeur"
+            },
+            "captions": {
+                "price": "Prix actuel",
+                "balance": "Solde actuel du wallet",
+                "value": "Valeur actuelle dans le wallet"
+            },
+            "unavailable": "L'historique du token est temporairement indisponible",
+            "buy": "Achat",
+            "sell": "Vente",
+            "trades": "Trades DEX ({period})",
+            "tradesCount": "{count} trades",
+            "noTrades": "Aucun trade DEX avec ce token sur la période",
+            "truncated": "Seuls les derniers trades de la période sont affichés.",
+            "explorer": "Explorateur",
+            "detailed": "Graphique détaillé",
+            "chart": {
+                "reset": "Réinitialiser",
+                "summary": "Graphique {metric}, {period} : {value}, {change}"
+            },
+            "earn": "Gagnez {apr} d'APR sur {symbol}",
+            "earnEstimate": "est. {value}/an",
+            "earnAction": "Gagner"
+        },
+        "analytics": {
+            "title": "Résumé d'exécution DEX",
+            "lead": "Routage DEX on-chain et PnL sur la période sélectionnée.",
+            "unavailable": "Les statistiques de trading sont temporairement indisponibles",
+            "empty": "Aucun trade DEX sur cette période",
+            "allTime": "Voir tout l'historique",
+            "neverTitle": "Aucun trade DEX enregistré",
+            "neverText": "Dès que ce wallet fera des swaps sur les DEX TON, son calendrier de trading, sa répartition par DEX, ses stats MEV et son PnL par token apparaîtront ici.",
+            "firstSwap": "Faites votre premier swap",
+            "volume": "Volume",
+            "activeDays": "{count} jour actif | {count} jours actifs",
+            "swaps": "Swaps",
+            "swapCount": "{count} swap | {count} swaps",
+            "failed": "{count} non exécutés",
+            "filled": "100 % exécutés",
+            "executed": "Exécutés",
+            "notExecuted": "Non exécutés",
+            "otherRoutes": "Autres routes",
+            "avgSwap": "Swap moyen",
+            "largest": "max. {value}",
+            "viaCoffee": "Via swap.coffee",
+            "smartMode": "{count} en Smart Mode",
+            "orders": "Ordres exécutés",
+            "ordersSplit": "limite {limit} · DCA {dca}",
+            "less": "Moins",
+            "more": "Plus",
+            "noSwaps": "Aucun swap DEX",
+            "byDex": "Par DEX",
+            "byToken": "Tokens les plus échangés",
+            "pnlLeaders": "PnL DEX global",
+            "pnlNote": "PnL réalisé plus latent des trades DEX sur toute la période connue, pas seulement la période sélectionnée.",
+            "truncated": "Ce wallet trade beaucoup : seuls ses derniers trades de la période sont comptés."
+        },
+        "calendar": {
+            "title": "Activité de trading",
+            "summary": "{swaps} · {volume} · {days} en {year}",
+            "day": "{date} · {swaps} · volume {volume}",
+            "upcoming": "À venir",
+            "peakMonth": "Mois record :",
+            "streak": "Plus longue série :",
+            "streakDays": "{count} jour | {count} jours",
+            "empty": "Aucune activité de swap DEX enregistrée en {year}"
+        },
+        "sweep": {
+            "button": "Convertir la poussière en {symbol}",
+            "hint": "Swappez les petits soldes en {symbol} d'un coup",
+            "threshold": "Soldes inférieurs à",
+            "empty": "Aucun token sous cette valeur",
+            "selectAll": "Tout sélectionner",
+            "unprofitable": "les frais dépassent le résultat",
+            "noRoute": "Aucune route",
+            "fee": "Frais de réseau",
+            "feeHint": "Ce que les swaps consomment en moyenne en frais de réseau.",
+            "signatures": "Transactions à signer",
+            "signaturesHint": "Votre wallet signe jusqu'à {count} swaps en une transaction",
+            "notEnoughGas": "{symbol} insuffisant pour les frais de réseau : une transaction nécessite {need}, le wallet en a {have}. Rechargez le wallet ou décochez les tokens aux frais les plus élevés.",
+            "impact": "{value} vs estimation",
+            "priceChanged": "Le prix a bougé : vous recevriez {now} {symbol} au lieu de {before}. Appuyez sur Continuer pour l'accepter.",
+            "gasNote": "Jusqu'à {amount} {symbol} sont joints à une transaction pour les frais de réseau ; la partie inutilisée est restituée.",
+            "convert": "Convertir {count} token ({value}) → {symbol} | Convertir {count} tokens ({value}) → {symbol}",
+            "signingLead": "Confirmez les transactions dans votre wallet une par une.",
+            "receive": "Vous recevez",
+            "doneLead": "Toutes les transactions sont envoyées. Les swaps prennent jusqu'à une minute ; le portefeuille s'actualise tout seul.",
+            "step": "Transaction {index} sur {total}",
+            "status": {
+                "waiting": "En attente",
+                "building": "Préparation…",
+                "signing": "Confirmer dans le wallet",
+                "sent": "Envoyée",
+                "done": "Terminée",
+                "rejected": "Non signée",
+                "partly": "{done} sur {total} swappés"
+            },
+            "resume": "Continuer",
+            "close": "Fermer",
+            "buildFailed": "Impossible de construire la transaction. Réessayez.",
+            "tooManyMessages": "Le wallet ne signe pas plus de {count} messages à la fois. Choisissez moins de tokens."
+        },
+        "rewind": {
+            "open": "Rewind {year}",
+            "button": "Rewind",
+            "play": "Lecture",
+            "pause": "Pause",
+            "close": "Fermer",
+            "portfolio": "Ouvrir le portefeuille",
+            "loading": "On fait couler votre année…",
+            "unavailable": "Impossible de charger le Rewind. Réessayez dans une minute.",
+            "incomplete": "L'année est encore en cours de lecture depuis la blockchain — les chiffres vont grossir.",
+            "connect": {
+                "text": "Connectez un wallet ou collez une adresse pour voir son année en stories.",
+                "lookup": "Ou collez une adresse ou un domaine .ton"
+            },
+            "dns": {
+                "missing": "{domain} est introuvable ou n'a aucun wallet associé.",
+                "failed": "Impossible de rechercher {domain}. Réessayez dans une minute."
+            },
+            "cover": {
+                "sub": "Votre année sur TON, gorgée après gorgée.",
+                "hint": "Touchez pour continuer"
+            },
+            "swaps": {
+                "kicker": "Vous étiez là",
+                "label": "swaps cette année",
+                "peak": "Mois le plus actif — {month}",
+                "activeDays": "jours actifs",
+                "streak": "jours d'affilée au mieux"
+            },
+            "volume": {
+                "kicker": "Argent en mouvement",
+                "label": "échangés en un an",
+                "biggest": "Plus gros swap",
+                "approx": "Les swaps trouvés uniquement on-chain sont valorisés selon leur côté TON ou stablecoin — une estimation."
+            },
+            "tokens": {
+                "kicker": "Votre menu",
+                "title": "Ce que vous avez le plus échangé",
+                "tried": "{count} tokens essayés au total"
+            },
+            "rhythm": {
+                "kicker": "Votre rythme",
+                "night": "Couche-tard",
+                "morning": "Lève-tôt",
+                "day": "Trader de jour",
+                "evening": "Trader du soir",
+                "around": "La plupart de vos swaps ont lieu vers {time}",
+                "local": "Heures de la journée, heure locale",
+                "hottest": "Jour le plus chaud"
+            },
+            "route": {
+                "kicker": "Où vous avez swappé",
+                "favorite": "Votre DEX favori de l'année",
+                "mev": "Protégés MEV ×{count}",
+                "limit": "ordres limites ×{count}",
+                "dca": "ordres DCA ×{count}"
+            },
+            "persona": {
+                "kicker": "Cette année, vous étiez",
+                "names": {
+                    "observer": "Observateur",
+                    "tourist": "Touriste",
+                    "trader": "Trader",
+                    "regular": "Habitué",
+                    "explorer": "Explorateur",
+                    "loyalist": "Fidèle",
+                    "sniper": "Sniper",
+                    "machine": "Machine à swaps",
+                    "whale": "Baleine"
+                },
+                "lines": {
+                    "observer": "Vous avez regardé le marché depuis la touche.",
+                    "tourist": "Quelques swaps, sans se presser — juste un coup d'œil.",
+                    "trader": "Mains sûres, tête froide, belle année.",
+                    "regular": "Le barista connaît votre commande — vous étiez là toute l'année.",
+                    "explorer": "Un nouveau token au menu ? Vous l'avez déjà goûté.",
+                    "loyalist": "Un seul token a capté votre cœur toute l'année.",
+                    "sniper": "Tirs rares, grosses cibles.",
+                    "machine": "Mille swaps et ça continue.",
+                    "whale": "Des millions en mouvement. Le marché l'a senti."
+                }
+            },
+            "quiet": {
+                "kicker": "Une année calme",
+                "title": "Aucun swap en {year}",
+                "text": "Ce wallet s'est reposé toute l'année. Le premier swap n'attend que vous.",
+                "action": "Faire un swap"
+            },
+            "stats": {
+                "swaps": "swaps",
+                "volume": "volume",
+                "activeDays": "jours actifs",
+                "topToken": "top token"
+            },
+            "share": {
+                "preparing": "Préparation…",
+                "save": "Enregistrer l'image",
+                "copy": "Copier le lien",
+                "copied": "Lien copié",
+                "text": "Mon année {year} sur TON : {swaps} swaps, {volume} échangés. Mon profil : {persona}. Découvrez le vôtre sur swap.coffee"
+            },
+            "card": {
+                "tokens": "Top tokens",
+                "footer": "Découvrez votre année sur swap.coffee/rewind"
+            },
+            "prompt": {
+                "title": "Votre Rewind {year} est prêt",
+                "text": "Découvrez comment vous avez tradé cette année — en stories.",
+                "watch": "Regarder",
+                "later": "Pas maintenant"
+            },
+            "duel": {
+                "kicker": "Duel",
+                "title": "Duel Rewind",
+                "vs": "vs",
+                "compare": "Défier un ami",
+                "another": "Nouveau rival",
+                "solo": "Mon Rewind",
+                "soloOther": "Rewind complet",
+                "cover": {
+                    "sub": "Deux wallets, une année, six manches."
+                },
+                "activity": {
+                    "kicker": "Manche 1 · Activité",
+                    "title": "Qui a tradé le plus souvent"
+                },
+                "money": {
+                    "kicker": "Manche 2 · Volume",
+                    "title": "Qui a le plus échangé"
+                },
+                "taste": {
+                    "kicker": "Manche 3 · Variété",
+                    "title": "Qui a le menu le plus large",
+                    "topToken": "top token",
+                    "dex": "DEX favori",
+                    "hour": "heure favorite"
+                },
+                "rounds": {
+                    "swaps": "Swaps",
+                    "activeDays": "Jours actifs",
+                    "streak": "Meilleure série, jours",
+                    "volume": "Volume",
+                    "biggest": "Plus gros swap",
+                    "tokens": "Tokens essayés"
+                },
+                "verdict": {
+                    "kicker": "Score final",
+                    "draw": "Égalité",
+                    "youWin": "Vous gagnez",
+                    "win": "{name} gagne",
+                    "personas": "{left} vs {right}"
+                },
+                "setup": {
+                    "own": "Comparez votre année avec celle d'un ami : envoyez un défi ou saisissez son adresse ou son domaine .ton.",
+                    "challenged": "{name} vous lance un défi. Connectez un wallet ou saisissez votre adresse ou domaine .ton pour comparer vos années.",
+                    "send": "Envoyer un défi",
+                    "copy": "Copier le lien du défi",
+                    "rival": "Adresse ou domaine .ton de l'ami",
+                    "self": "Votre adresse ou domaine .ton",
+                    "rivalName": "Nom de l'ami (facultatif)",
+                    "go": "Comparer"
+                },
+                "rename": {
+                    "label": "Changer le nom",
+                    "save": "OK"
+                },
+                "share": {
+                    "text": "Duel Rewind {year} : {left} {score} {right}. Votre année était-elle plus chaude ? Vérifiez sur swap.coffee",
+                    "challenge": "Qui a eu l'année {year} la plus chaude sur TON ? Ouvrez le lien et comparez votre Rewind au mien"
+                },
+                "card": {
+                    "footer": "Défiez un ami sur swap.coffee/rewind"
+                }
+            }
+        }
     }
 }

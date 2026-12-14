@@ -2146,5 +2146,760 @@
             "minDeposit": "最低存入",
             "warning": "仅发送 {chain} 上的 {symbol}。低于 {min} 的存入会等待累计达到该金额。"
         }
+    },
+    "portfolio": {
+        "qr": {
+            "button": "钱包二维码",
+            "title": "钱包二维码",
+            "image": "钱包地址二维码",
+            "network": "TON 网络",
+            "download": "下载 PNG",
+            "paint": "点击中心或拖动进行涂色",
+            "tooLong": "内容过长，无法生成二维码。"
+        },
+        "title": "投资组合",
+        "loading": "加载中…",
+        "retry": "重试",
+        "connect": "连接钱包",
+        "lookup": "打开",
+        "myWallet": "我的钱包",
+        "copy": "复制地址",
+        "copied": "已复制",
+        "change24h": "24h",
+        "unrealized": "未实现 PnL",
+        "realized": "已实现 PnL",
+        "pnlSince": "根据该钱包自 {date} 起的 DEX 交易计算。通过转账收到的代币没有买入价。",
+        "pnlHint": "根据该钱包的 DEX 交易计算。目前还没有交易。",
+        "warning": "无法加载：{parts}。总额可能低于实际值。",
+        "warnings": {
+            "positions": "DeFi 持仓",
+            "staking": "质押",
+            "orders": "未成交订单",
+            "pnl": "PnL"
+        },
+        "allocationTitle": "资产配置",
+        "placements": {
+            "wallet": "钱包",
+            "staking": "质押",
+            "liquidity": "流动性池",
+            "lending": "借贷",
+            "vault": "金库",
+            "orders": "未成交订单",
+            "nft": "NFT"
+        },
+        "categories": {
+            "base": "基础资产",
+            "stable": "稳定币",
+            "lst": "流动性质押",
+            "lp": "LP 代币",
+            "meme": "Meme",
+            "protocol": "协议",
+            "infra": "基础设施",
+            "other": "其他"
+        },
+        "tags": {
+            "base": "基础",
+            "stable": "稳定",
+            "lst": "LST",
+            "lp": "LP",
+            "meme": "Meme",
+            "protocol": "协议",
+            "infra": "基建",
+            "other": "其他"
+        },
+        "state": {
+            "disconnected": {
+                "title": "连接或搜索 TON 钱包",
+                "text": "连接钱包以追踪余额、DeFi 收益和 DEX PnL，或以只读模式查询任意 TON 地址。",
+                "search": "搜索钱包"
+            },
+            "zero": {
+                "title": "暂无钱包活动",
+                "text": "该钱包余额为零，在 TON 上还没有代币、DeFi 持仓、NFT 或交易。"
+            }
+        },
+        "tabs": {
+            "overview": "概览",
+            "tokens": "代币",
+            "defi": "DeFi",
+            "nfts": "NFT",
+            "history": "历史",
+            "earn": "赚取",
+            "analytics": "分析"
+        },
+        "periods": {
+            "1d": "1天",
+            "7d": "7天",
+            "30d": "30天",
+            "90d": "90天",
+            "1y": "1年",
+            "all": "全部"
+        },
+        "history": {
+            "empty": "历史数据不足，暂无法生成图表",
+            "unavailable": "价值历史暂时不可用",
+            "truncated": "该钱包历史较长：图表从 {date} 开始。",
+            "syncing": "该钱包的历史仍在加载：图表很快会向前延伸。"
+        },
+        "tokens": {
+            "asset": "代币",
+            "price": "价格",
+            "balance": "余额",
+            "value": "价值",
+            "entry": "平均买入价",
+            "pnl": "PnL",
+            "swap": "兑换",
+            "empty": "该钱包中没有代币",
+            "emptyHint": "代币到达该地址后，余额、价格和 DEX 买入表现将显示在这里。",
+            "partial": "占余额的 {percent}%",
+            "partialHint": "只有这部分余额是在 DEX 上买入的。其余通过转账获得，没有买入价。",
+            "noEntryHint": "该代币并非通过此钱包在 DEX 上买入，因此没有买入价。",
+            "closed": "已平仓",
+            "realizedTotal": "已实现 {value}",
+            "bought": "买入",
+            "sold": "卖出",
+            "trades": "交易",
+            "lastTrade": "最近交易",
+            "realized": "已实现 PnL",
+            "search": "搜索代币",
+            "clearSearch": "清除搜索",
+            "hideSmall": "隐藏 <$1",
+            "categoriesLabel": "分类：",
+            "categoriesTitle": "分类",
+            "allCategories": "全部",
+            "categoriesCount": "{count} 个分类",
+            "clear": "清除（{count}）",
+            "dustHidden": "已隐藏 {count} 个粉尘代币（<$1） | 已隐藏 {count} 个粉尘代币（<$1）",
+            "showAll": "显示全部",
+            "profit": "盈利",
+            "loss": "亏损",
+            "yield": "收益",
+            "showing": "显示 {shown} / {total}",
+            "resetFilters": "重置筛选",
+            "nothingFound": "没有符合筛选条件的代币"
+        },
+        "positions": {
+            "empty": "没有 DeFi 持仓或未成交订单",
+            "apr": "APR",
+            "unlock": "解锁",
+            "value": "价值",
+            "idle": "你的 {value} 闲置在钱包中。",
+            "emptyHint": "质押 GRAM、在 EVAA 借贷，或在 Coffee DEX 提供流动性，开始赚取被动收益。",
+            "emptyZero": "该地址持有的质押、借贷和流动性持仓将显示在这里。",
+            "explore": "浏览收益池",
+            "deployed": "已投入总额",
+            "active": "{count} 个活跃持仓 | {count} 个活跃持仓",
+            "yearly": "预估年收益",
+            "avgApr": "平均 APR {apr}",
+            "variable": "浮动",
+            "nextUnlock": "下次解锁",
+            "flexible": "活期",
+            "noLocks": "没有锁定的持仓",
+            "search": "搜索持仓或协议",
+            "addYield": "+ 添加收益",
+            "nothingFound": "没有符合当前筛选条件的 DeFi 持仓。",
+            "position": "持仓",
+            "protocol": "协议",
+            "title": "DeFi 持仓",
+            "positionValue": "持仓价值",
+            "onChain": "链上活跃",
+            "poolShare": "占池 {share}",
+            "yieldApr": "收益 / APR",
+            "perYear": "{value}/年",
+            "tvl": "池 TVL",
+            "status": "状态 / 解锁",
+            "unlockIn": "{count} 天后解锁 | {count} 天后解锁",
+            "verified": "已验证池",
+            "openPool": "打开池",
+            "openStaking": "打开质押",
+            "explorer": "区块浏览器"
+        },
+        "kinds": {
+            "liquidity": "流动性",
+            "liquid_staking": "流动性质押",
+            "lending": "借贷",
+            "vault": "金库",
+            "staking": "质押"
+        },
+        "orders": {
+            "title": "未成交订单",
+            "limit": "限价单",
+            "dca": "DCA",
+            "vca": "VCA",
+            "left": "待兑换",
+            "accumulated": "已买入",
+            "order": "订单",
+            "created": "创建时间"
+        },
+        "nfts": {
+            "count": "NFT",
+            "estimated": "估值",
+            "noCollection": "无系列",
+            "onSale": "出售中",
+            "floor": "地板价",
+            "noFloor": "无估值",
+            "empty": "该钱包中没有 NFT",
+            "emptyHint": "该地址持有的 Telegram 用户名、匿名号码和 TON 收藏品将显示在这里，并附带 Getgems 地板价估值。",
+            "emptyZero": "该地址持有的 Telegram 用户名、匿名号码和 TON 收藏品将显示在这里。",
+            "valuedOnly": "仅有估值",
+            "withPrice": "有价格",
+            "ofTotal": "共 {count}",
+            "collectionsCount": "{count} 个系列 | {count} 个系列",
+            "sorts": {
+                "value": "价值",
+                "count": "数量"
+            },
+            "showing": "显示该系列 {count} 个 NFT 中的 {shown} 个。",
+            "verified": "已验证系列",
+            "valuation": "估值",
+            "byFloor": "按系列地板价",
+            "byPurchase": "按买入价",
+            "status": "状态",
+            "inWallet": "在钱包中",
+            "getgems": "在 Getgems 查看",
+            "address": "地址",
+            "unavailable": "NFT 暂时不可用",
+            "truncated": "该钱包持有的 NFT 多于此处显示的数量。",
+            "note": "已验证系列按 Getgems 地板价估值；没有地板价时按钱包买入价估值。点击任意收藏品查看详情。",
+            "search": "搜索 NFT 或系列",
+            "views": {
+                "collections": "系列",
+                "items": "全部 NFT"
+            },
+            "nothingFound": "未找到内容",
+            "showMore": "再显示 {count} 个",
+            "bought": "买入价",
+            "boughtHint": "该系列没有地板价，因此 NFT 按此钱包的买入价估值。"
+        },
+        "activity": {
+            "tx": {
+                "status": "状态",
+                "confirmed": "已确认",
+                "spam": "垃圾信息 · 请勿打开备注中的链接",
+                "category": "类别",
+                "to": "收款方",
+                "from": "发送方",
+                "route": "路由",
+                "splits": "{count} 个拆分 | {count} 个拆分",
+                "memo": "备注",
+                "transaction": "交易 | 交易",
+                "copy": "复制交易哈希",
+                "tonviewer": "在 Tonviewer 查看"
+            },
+            "filters": {
+                "all": "全部",
+                "swap": "兑换",
+                "transfer": "转账",
+                "nft": "NFT",
+                "defi": "DeFi",
+                "failed": "失败"
+            },
+            "types": {
+                "swap": "兑换",
+                "send": "已发送",
+                "receive": "已接收",
+                "nft_send": "NFT 已发送",
+                "nft_receive": "NFT 已接收",
+                "nft_purchase": "NFT 购买",
+                "stake": "质押",
+                "unstake": "解除质押",
+                "deposit": "存入",
+                "withdraw": "提取",
+                "claim": "领取",
+                "liquidity_add": "已添加流动性",
+                "liquidity_remove": "已移除流动性",
+                "mint": "铸造",
+                "burn": "销毁",
+                "contract_call": "合约调用",
+                "other": "操作"
+            },
+            "kinds": {
+                "mev_protection": "swap.coffee MEV 保护",
+                "strategy_wallet": "swap.coffee 订单钱包",
+                "swap_router": "swap.coffee 路由器",
+                "coffee_staking": "swap.coffee 质押"
+            },
+            "today": "今天",
+            "yesterday": "昨天",
+            "to": "发往",
+            "from": "来自",
+            "failed": "失败",
+            "pending": "处理中",
+            "smartMode": "智能模式",
+            "mevProtected": "MEV 保护",
+            "partlyFailed": "{count} 个拆分失败",
+            "more": "显示更多",
+            "empty": "暂无活动记录",
+            "emptyHint": "交易确认后，该钱包的兑换、转账和 DeFi 活动将显示在这里。",
+            "unavailable": "历史记录暂时不可用",
+            "showSpam": "显示垃圾信息",
+            "spam": "垃圾信息",
+            "search": "搜索代币、地址或备注",
+            "searchHint": "仅搜索已加载的历史记录",
+            "nothingFound": "没有符合该筛选条件的活动。",
+            "explorer": "在区块浏览器中打开",
+            "export": "导出 CSV",
+            "exportHint": "将已加载的历史记录下载为 CSV 文件"
+        },
+        "privacy": {
+            "hide": "隐藏余额",
+            "show": "显示余额",
+            "toastHidden": "余额已隐藏",
+            "toastVisible": "余额已显示",
+            "hidden": "已隐藏"
+        },
+        "earn": {
+            "lead": "可让该钱包闲置代币派上用场的池。收入按当前 APR 估算。",
+            "idle": "可存入",
+            "yearly": "每年",
+            "monthly": "每月",
+            "periodMonth": "1个月",
+            "allTokens": "全部代币",
+            "noIl": "无 IL",
+            "bestFit": "最匹配",
+            "allPools": "全部 {count} 个 {symbol} 池",
+            "allIdle": "全部闲置代币",
+            "otherIdle": "其他闲置代币",
+            "onlyLp": "{tokens} 仅匹配流动性池（已被“无 IL”筛选隐藏）。",
+            "showLp": "显示 LP 池",
+            "noSingle": "收益页面中没有 {symbol} 的单币池",
+            "noSingleHint": "{symbol} 匹配 {count} 个流动性池（已被“无 IL”筛选隐藏）。 | {symbol} 匹配 {count} 个流动性池（已被“无 IL”筛选隐藏）。",
+            "showLpCount": "显示 {count} 个 LP 池 | 显示 {count} 个 LP 池",
+            "empty": "暂无赚取机会",
+            "emptyHint": "选择一个池并提供流动性，即可在 TON 上赚取交易手续费和收益。",
+            "deployed": "没有可投入的闲置代币",
+            "deployedHint": "你的钱包余额已在 DeFi 中运作。如需向其他池提供流动性，请打开收益页面。",
+            "small": "暂无建议",
+            "smallHint": "钱包中余额足够大的代币才会在此显示对应的池。你也可以打开收益页面自行选择池。",
+            "smallHintDefi": "钱包中余额足够大的代币才会在此显示对应的池。你的流动性和质押在 DeFi 标签页中。",
+            "provide": "提供流动性",
+            "explore": "在收益页面浏览所有池",
+            "unavailable": "赚取选项暂时不可用",
+            "note": "APR 会随时间变化，不作保证。流动性池存在无常损失风险。"
+        },
+        "wallets": {
+            "button": "地址簿",
+            "title": "地址簿",
+            "address": "钱包地址",
+            "addressPlaceholder": "UQ… 或 EQ…",
+            "label": "备注名",
+            "labelPlaceholder": "例如：冷钱包、巨鲸 #1",
+            "own": "这是我的钱包",
+            "ownHint": "它将显示在投资组合的钱包切换器中",
+            "ownBadge": "我的",
+            "active": "当前",
+            "add": "添加地址",
+            "save": "保存",
+            "cancel": "取消",
+            "open": "打开",
+            "edit": "编辑",
+            "remove": "删除",
+            "saved": "已保存的地址",
+            "empty": "还没有保存的地址。请在上方添加钱包。",
+            "invalidAddress": "这看起来不像 TON 地址",
+            "labelAddress": "为该地址命名"
+        },
+        "bar": {
+            "sweep": "清理粉尘",
+            "watching": "关注中",
+            "save": "加入自选",
+            "saved": "已在自选中",
+            "mine": "我的",
+            "watch": "关注",
+            "more": "更多操作"
+        },
+        "share": "分享",
+        "shareHint": "分享此投资组合",
+        "shared": "链接已复制",
+        "search": {
+            "open": "打开钱包投资组合"
+        },
+        "netWorth": "净资产",
+        "overview": {
+            "topHoldings": "主要持仓",
+            "asset": "资产 / 持仓",
+            "source": "来源",
+            "yield": "收益 / 24h",
+            "unlocks": "{date} 解锁",
+            "performance": "表现与收益",
+            "openTracked": "DEX 追踪的未平仓",
+            "dexTrades": "{count} 笔 DEX 交易 | {count} 笔 DEX 交易",
+            "closedPartial": "已平仓 + 部分",
+            "noClosed": "没有已平仓交易",
+            "passive": "被动收入",
+            "perYear": "预估每年",
+            "idleWallet": "钱包闲置",
+            "signals": "钱包信号",
+            "since": "DEX 交易起始于",
+            "activity": "{year} 年 DEX 活动",
+            "venue": "常用平台",
+            "coffeeShare": "{share}（{swaps} · {mev} MEV）",
+            "explore": "浏览收益",
+            "yieldLink": "收益（{count}）",
+            "estimate": "预估 {value}/年",
+            "deposit": "存入"
+        },
+        "actions": {
+            "swap": "兑换",
+            "earn": "让闲置代币发挥作用"
+        },
+        "tiles": {
+            "positions": "{count} 个持仓 | {count} 个持仓"
+        },
+        "allocationModes": {
+            "placement": "位置",
+            "categories": "分类",
+            "tokens": "代币"
+        },
+        "allocation": {
+            "placements": "{count} 个位置 | {count} 个位置",
+            "categories": "{count} 个分类 | {count} 个分类",
+            "tokens": "{count} 个代币 | {count} 个代币",
+            "positions": "{count} 个持仓 | {count} 个持仓",
+            "orders": "{count} 个订单 | {count} 个订单",
+            "nfts": "{count} 个 NFT | {count} 个 NFT",
+            "apr": "{apr} APR",
+            "hint": "悬停任意区块查看持仓和收益",
+            "hintTouch": "点按任意区块查看持仓和收益",
+            "scanning": "扫描中…",
+            "rescan": "重新扫描",
+            "dustTokens": "{count} 个粉尘代币 | {count} 个粉尘代币",
+            "dustIdle": "{tokens}（{value}）处于闲置。 | {tokens}（{value}）处于闲置。"
+        },
+        "highlights": {
+            "title": "亮点",
+            "gainer": "24h 涨幅最大",
+            "loser": "24h 跌幅最大",
+            "best": "表现最好的未平仓",
+            "worst": "表现最差的未平仓"
+        },
+        "summary": {
+            "netWorth": "总净资产",
+            "netWorthHint": "DeFi 持仓（{defi}）、钱包代币（{tokens}）和 NFT 估值（{nft}）的合计价值。",
+            "walletTokens": "钱包代币",
+            "unrealized": "未实现 PnL（DEX）",
+            "tokensCount": "{count} 个代币 | {count} 个代币",
+            "tradesCount": "{count} 笔交易 | {count} 笔交易",
+            "inProfit": "盈利",
+            "inLoss": "亏损"
+        },
+        "chart": {
+            "modes": {
+                "value": "价值",
+                "pnl": "PnL",
+                "assets": "构成",
+                "trading": "交易"
+            },
+            "breakdowns": {
+                "tokens": "代币",
+                "categories": "分类"
+            },
+            "captions": {
+                "value": "{period}内钱包和 DeFi 余额变化",
+                "pnl": "{period}内 DEX 交易 PnL",
+                "assets": {
+                    "tokens": "已追踪的钱包和 DeFi 资产（按代币）",
+                    "categories": "已追踪的钱包和 DeFi 资产（按分类）"
+                },
+                "trading": "{period}内 DEX 兑换交易量"
+            },
+            "notes": {
+                "value": "图表涵盖钱包（代币和 LP 代币）与 DeFi 持仓，终点为钱包 + DeFi 总额。swap.coffee 质押、EVAA 借贷和集中流动性的历史根据存入和提取记录重建；其他持仓按今天的规模绘制。图表不含 NFT。",
+                "pnl": "在 DEX 上买入的代币的已实现与未实现 PnL，按每个时刻的价格计算。通过转账收到的代币没有买入价，不计入。",
+                "assets": "已追踪价值的构成：钱包中的某个代币与 DeFi 持仓中的同一代币合并计算。该时段最大的代币单独显示，其余归入“其他”。",
+                "trading": "该钱包在所有 DEX 上的兑换交易量。包含多跳或拆分的路由算作一次兑换。"
+            },
+            "noTrades": "该时段内没有 DEX 交易",
+            "swaps": "{count} 次兑换",
+            "title": "钱包与 DeFi 历史",
+            "tracked": "已追踪 {tracked} / {total}",
+            "trackedAll": "已追踪 100% 的余额",
+            "trackedHint": "历史曲线涵盖钱包代币、LP 代币和 DeFi 持仓。持仓中 {untracked} 的历史未在链上追踪：整个时段内均按今天的规模绘制。NFT（{nft}）在总净资产中单独显示。",
+            "trackedAllHint": "历史曲线涵盖钱包代币、LP 代币和 DeFi 持仓，终点为钱包 + DeFi 总额。持仓的历史价值即存入金额，按每个时刻的价格计算。NFT（{nft}）在总净资产中单独显示。",
+            "since": "历史自 {date} 起"
+        },
+        "token": {
+            "close": "关闭",
+            "closed": "已平仓 · {count} 笔 DEX 交易 | 已平仓 · {count} 笔 DEX 交易",
+            "metrics": {
+                "price": "价格",
+                "balance": "余额",
+                "value": "价值"
+            },
+            "captions": {
+                "price": "当前价格",
+                "balance": "钱包当前余额",
+                "value": "钱包当前价值"
+            },
+            "unavailable": "代币历史暂时不可用",
+            "buy": "买入",
+            "sell": "卖出",
+            "trades": "DEX 交易（{period}）",
+            "tradesCount": "{count} 笔交易",
+            "noTrades": "该时段内没有此代币的 DEX 交易",
+            "truncated": "仅显示该时段内最近的交易。",
+            "explorer": "区块浏览器",
+            "detailed": "详细图表",
+            "chart": {
+                "reset": "重置",
+                "summary": "{metric}图表，{period}：{value}，{change}"
+            },
+            "earn": "用 {symbol} 赚取 {apr} APR",
+            "earnEstimate": "预估 {value}/年",
+            "earnAction": "赚取"
+        },
+        "analytics": {
+            "title": "DEX 执行概况",
+            "lead": "所选时间范围内的链上 DEX 路由与 PnL。",
+            "unavailable": "交易统计暂时不可用",
+            "empty": "该时段内没有 DEX 交易",
+            "allTime": "查看全部时段",
+            "neverTitle": "暂无 DEX 交易记录",
+            "neverText": "该钱包在 TON DEX 上兑换后，其交易日历、DEX 分布、MEV 统计和代币 PnL 将显示在这里。",
+            "firstSwap": "完成首次兑换",
+            "volume": "交易量",
+            "activeDays": "{count} 个活跃日 | {count} 个活跃日",
+            "swaps": "兑换",
+            "swapCount": "{count} 次兑换 | {count} 次兑换",
+            "failed": "{count} 笔未执行",
+            "filled": "100% 成交",
+            "executed": "已执行",
+            "notExecuted": "未执行",
+            "otherRoutes": "其他路由",
+            "avgSwap": "平均每笔兑换",
+            "largest": "最大 {value}",
+            "viaCoffee": "通过 swap.coffee",
+            "smartMode": "{count} 笔使用智能模式",
+            "orders": "订单成交",
+            "ordersSplit": "限价 {limit} · DCA {dca}",
+            "less": "少",
+            "more": "多",
+            "noSwaps": "没有 DEX 兑换",
+            "byDex": "按 DEX",
+            "byToken": "交易最多的代币",
+            "pnlLeaders": "DEX 累计 PnL",
+            "pnlNote": "该钱包已知全部历史内 DEX 交易的已实现与未实现 PnL，不限于所选时段。",
+            "truncated": "该钱包交易频繁：仅统计该时段内最近的交易。"
+        },
+        "calendar": {
+            "title": "交易活动",
+            "summary": "{year} 年：{swaps} · {volume} · {days}",
+            "day": "{date} · {swaps} · 交易量 {volume}",
+            "upcoming": "尚未到来",
+            "peakMonth": "最活跃月份：",
+            "streak": "最长连续：",
+            "streakDays": "{count} 天 | {count} 天",
+            "empty": "{year} 年没有 DEX 兑换活动记录"
+        },
+        "sweep": {
+            "button": "将粉尘兑换为 {symbol}",
+            "hint": "一次性将小额余额兑换为 {symbol}",
+            "threshold": "余额低于",
+            "empty": "没有低于该价值的代币",
+            "selectAll": "全选",
+            "unprofitable": "手续费高于所得",
+            "noRoute": "无路由",
+            "fee": "网络手续费",
+            "feeHint": "兑换平均消耗的网络手续费。",
+            "signatures": "待签名交易",
+            "signaturesHint": "你的钱包可在一笔交易中签署最多 {count} 次兑换",
+            "notEnoughGas": "{symbol} 不足以支付网络手续费：交易需要 {need}，钱包中有 {have}。请为钱包充值，或取消勾选手续费最高的代币。",
+            "impact": "较预估 {value}",
+            "priceChanged": "价格已变动：你将获得 {now} {symbol}，而非 {before}。点击“继续”接受。",
+            "gasNote": "每笔交易最多附带 {amount} {symbol} 用于网络手续费，未使用的部分会退回。",
+            "convert": "兑换 {count} 个代币（{value}）→ {symbol} | 兑换 {count} 个代币（{value}）→ {symbol}",
+            "signingLead": "请在钱包中逐笔确认交易。",
+            "receive": "你将收到",
+            "doneLead": "所有交易已发送。兑换最多需要一分钟，投资组合会自动刷新。",
+            "step": "第 {index} / {total} 笔交易",
+            "status": {
+                "waiting": "等待中",
+                "building": "准备中…",
+                "signing": "请在钱包中确认",
+                "sent": "已发送",
+                "done": "完成",
+                "rejected": "未签名",
+                "partly": "已兑换 {done} / {total}"
+            },
+            "resume": "继续",
+            "close": "关闭",
+            "buildFailed": "无法构建交易，请重试。",
+            "tooManyMessages": "钱包一次最多签署 {count} 条消息。请减少所选代币。"
+        },
+        "rewind": {
+            "open": "{year} Rewind",
+            "button": "Rewind",
+            "play": "播放",
+            "pause": "暂停",
+            "close": "关闭",
+            "portfolio": "打开投资组合",
+            "loading": "正在冲泡你的这一年…",
+            "unavailable": "无法加载 Rewind，请稍后重试。",
+            "incomplete": "仍在从区块链读取这一年的数据，数字还会增长。",
+            "connect": {
+                "text": "连接钱包或粘贴地址，以故事形式查看它的年度回顾。",
+                "lookup": "或粘贴地址或 .ton 域名"
+            },
+            "dns": {
+                "missing": "未找到 {domain}，或它没有关联钱包。",
+                "failed": "无法查询 {domain}，请稍后重试。"
+            },
+            "cover": {
+                "sub": "你在 TON 上的一年，一口一口品味。",
+                "hint": "点按继续"
+            },
+            "swaps": {
+                "kicker": "你一直在场",
+                "label": "今年兑换次数",
+                "peak": "最活跃月份 — {month}",
+                "activeDays": "活跃天数",
+                "streak": "最长连续天数"
+            },
+            "volume": {
+                "kicker": "资金流动",
+                "label": "一年交易额",
+                "biggest": "最大一笔兑换",
+                "approx": "仅在链上发现的兑换按其 TON 或稳定币一侧估值，仅为估算。"
+            },
+            "tokens": {
+                "kicker": "你的菜单",
+                "title": "你交易最多的代币",
+                "tried": "共尝试了 {count} 个代币"
+            },
+            "rhythm": {
+                "kicker": "你的节奏",
+                "night": "夜猫子",
+                "morning": "早起鸟",
+                "day": "白天交易者",
+                "evening": "傍晚交易者",
+                "around": "你的大部分兑换发生在 {time} 前后",
+                "local": "一天中的小时，当地时间",
+                "hottest": "最火热的一天"
+            },
+            "route": {
+                "kicker": "你在哪里兑换",
+                "favorite": "你今年最爱的 DEX",
+                "mev": "MEV 保护 ×{count}",
+                "limit": "限价单 ×{count}",
+                "dca": "DCA 订单 ×{count}"
+            },
+            "persona": {
+                "kicker": "今年你是",
+                "names": {
+                    "observer": "观察者",
+                    "tourist": "游客",
+                    "trader": "交易者",
+                    "regular": "常客",
+                    "explorer": "探索者",
+                    "loyalist": "忠实信徒",
+                    "sniper": "狙击手",
+                    "machine": "兑换机器",
+                    "whale": "巨鲸"
+                },
+                "lines": {
+                    "observer": "你在场边静观市场。",
+                    "tourist": "寥寥几笔兑换，不急不躁，你是来逛逛的。",
+                    "trader": "手稳心清，这一年过得漂亮。",
+                    "regular": "咖啡师都记得你的口味，你一年到头都在这儿。",
+                    "explorer": "菜单上上新了代币？你早就尝过鲜了。",
+                    "loyalist": "一整年，有一个代币占据了你的心。",
+                    "sniper": "出手不多，目标很大。",
+                    "machine": "上千次兑换，仍在继续。",
+                    "whale": "七位数的资金流动，市场都感受到了。"
+                }
+            },
+            "quiet": {
+                "kicker": "平静的一年",
+                "title": "{year} 年没有兑换",
+                "text": "这个钱包整年都在休息。第一次兑换只需轻轻一点。",
+                "action": "去兑换"
+            },
+            "stats": {
+                "swaps": "兑换",
+                "volume": "交易额",
+                "activeDays": "活跃天数",
+                "topToken": "最常用代币"
+            },
+            "share": {
+                "preparing": "准备中…",
+                "save": "保存图片",
+                "copy": "复制链接",
+                "copied": "链接已复制",
+                "text": "我在 TON 上的 {year} 年：{swaps} 次兑换，交易额 {volume}，我是{persona}。来 swap.coffee 看看你的"
+            },
+            "card": {
+                "tokens": "热门代币",
+                "footer": "在 swap.coffee/rewind 查看你的年度回顾"
+            },
+            "prompt": {
+                "title": "你的 {year} Rewind 已就绪",
+                "text": "以故事形式回顾你今年的交易。",
+                "watch": "观看",
+                "later": "暂不"
+            },
+            "duel": {
+                "kicker": "对决",
+                "title": "Rewind 对决",
+                "vs": "VS",
+                "compare": "与好友对决",
+                "another": "新对手",
+                "solo": "我的 Rewind",
+                "soloOther": "完整 Rewind",
+                "cover": {
+                    "sub": "两个钱包，一年时间，六个回合。"
+                },
+                "activity": {
+                    "kicker": "第 1 回合 · 活跃度",
+                    "title": "谁交易更频繁"
+                },
+                "money": {
+                    "kicker": "第 2 回合 · 交易额",
+                    "title": "谁的资金流动更多"
+                },
+                "taste": {
+                    "kicker": "第 3 回合 · 广度",
+                    "title": "谁的菜单更丰富",
+                    "topToken": "最常用代币",
+                    "dex": "最爱 DEX",
+                    "hour": "最爱时段"
+                },
+                "rounds": {
+                    "swaps": "兑换",
+                    "activeDays": "活跃天数",
+                    "streak": "最长连续（天）",
+                    "volume": "交易额",
+                    "biggest": "最大一笔兑换",
+                    "tokens": "尝试的代币"
+                },
+                "verdict": {
+                    "kicker": "最终比分",
+                    "draw": "平局",
+                    "youWin": "你赢了",
+                    "win": "{name} 获胜",
+                    "personas": "{left} VS {right}"
+                },
+                "setup": {
+                    "own": "与好友比较你们的一年：发送挑战，或输入对方的地址或 .ton 域名。",
+                    "challenged": "{name} 向你发起挑战。连接钱包或输入你的地址或 .ton 域名，比较你们的一年。",
+                    "send": "发送挑战",
+                    "copy": "复制挑战链接",
+                    "rival": "好友的地址或 .ton 域名",
+                    "self": "你的地址或 .ton 域名",
+                    "rivalName": "好友名称（可选）",
+                    "go": "比较"
+                },
+                "rename": {
+                    "label": "修改名称",
+                    "save": "确定"
+                },
+                "share": {
+                    "text": "{year} Rewind 对决：{left} {score} {right}。你的一年更火热吗？来 swap.coffee 看看",
+                    "challenge": "谁在 TON 上的 {year} 年更火热？打开链接，比较你我的 Rewind"
+                },
+                "card": {
+                    "footer": "在 swap.coffee/rewind 向好友发起挑战"
+                }
+            }
+        }
     }
 }
