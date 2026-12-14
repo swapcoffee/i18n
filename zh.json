@@ -2506,7 +2506,8 @@
             "saved": "已在自选中",
             "mine": "我的",
             "watch": "关注",
-            "more": "更多操作"
+            "more": "更多操作",
+            "wallets": "钱包"
         },
         "share": "分享",
         "shareHint": "分享此投资组合",
@@ -2824,6 +2825,7 @@
             "share": {
                 "preparing": "准备中…",
                 "save": "保存图片",
+                "saveShort": "保存",
                 "copy": "复制链接",
                 "copied": "链接已复制",
                 "text": "我在 TON 上的 {year} 年：{swaps} 次兑换，交易额 {volume}，我是{persona}。来 swap.coffee 看看你的"

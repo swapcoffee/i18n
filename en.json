@@ -2513,7 +2513,8 @@
             "saved": "Saved in Watchlist",
             "mine": "Mine",
             "watch": "Watch",
-            "more": "More actions"
+            "more": "More actions",
+            "wallets": "Wallets"
         },
         "share": "Share",
         "shareHint": "Share this portfolio",
@@ -2831,6 +2832,7 @@
             "share": {
                 "preparing": "Preparing…",
                 "save": "Save image",
+                "saveShort": "Save",
                 "copy": "Copy link",
                 "copied": "Link copied",
                 "text": "My {year} on TON: {swaps} swaps, {volume} traded — I was the {persona}. See yours on swap.coffee"

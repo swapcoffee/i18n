@@ -2507,7 +2507,8 @@
             "saved": "Dans les favoris",
             "mine": "Le mien",
             "watch": "Suivre",
-            "more": "Plus d'actions"
+            "more": "Plus d'actions",
+            "wallets": "Wallets"
         },
         "share": "Partager",
         "shareHint": "Partager ce portefeuille",
@@ -2825,6 +2826,7 @@
             "share": {
                 "preparing": "Préparation…",
                 "save": "Enregistrer l'image",
+                "saveShort": "Enregistrer",
                 "copy": "Copier le lien",
                 "copied": "Lien copié",
                 "text": "Mon année {year} sur TON : {swaps} swaps, {volume} échangés. Mon profil : {persona}. Découvrez le vôtre sur swap.coffee"

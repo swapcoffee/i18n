@@ -2508,7 +2508,8 @@
             "saved": "Guardada en Favoritos",
             "mine": "Mía",
             "watch": "Observar",
-            "more": "Más acciones"
+            "more": "Más acciones",
+            "wallets": "Wallets"
         },
         "share": "Compartir",
         "shareHint": "Compartir este portafolio",
@@ -2826,6 +2827,7 @@
             "share": {
                 "preparing": "Preparando…",
                 "save": "Guardar imagen",
+                "saveShort": "Guardar",
                 "copy": "Copiar enlace",
                 "copied": "Enlace copiado",
                 "text": "Mi {year} en TON: {swaps} swaps, {volume} operados. Mi perfil: {persona}. Mira el tuyo en swap.coffee"
