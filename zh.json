@@ -2973,5 +2973,297 @@
                 }
             }
         }
+    },
+    "developers": {
+        "title": "API & MCP Connect",
+        "subtitle": "为你的应用或 AI 智能体提供兑换路由和代币数据。\n一个 API 密钥，免费起步。",
+        "apiReference": "API 参考",
+        "docs": "文档",
+        "stats": {
+            "free": "每小时免费",
+            "top": "每小时最高",
+            "payment": "链上支付"
+        },
+        "plans": {
+            "title": "套餐",
+            "current": "当前套餐",
+            "featured": "推荐",
+            "forever": "/ 永久",
+            "perDays": "/ {days} 天",
+            "includedFree": "免费包含：",
+            "everythingIn": "{plan} 的全部功能，外加：",
+            "multiplier": "{times} 倍吞吐量",
+            "baseThroughput": "基础吞吐量",
+            "perHour": "{limit} 次请求 / 小时",
+            "unlimited": "请求不限量",
+            "capabilities": "功能",
+            "expiryNote": "付费套餐到期后，你的密钥将继续按 Free 限额使用。",
+            "baseApi": "聚合器与代币 API 访问权限",
+            "maxKeysOne": "1 个 API 密钥",
+            "basePartners": "合作伙伴推荐码与自定义兑换手续费",
+            "complexRoutes": "复杂路由：更多拆分和跳数",
+            "extendedStatus": "扩展交易状态",
+            "cycles": "循环路由（输入与输出代币相同）",
+            "get": "开通 {plan}",
+            "extend": "续期",
+            "getKey": "获取免费密钥",
+            "keyCreated": "已创建免费密钥"
+        },
+        "signin": {
+            "title": "重新连接钱包以管理 API 密钥",
+            "text": "钱包确认已过期。重新连接只需一次签名。",
+            "missing": "使用钱包登录以管理 API 密钥。重新连接只需一次签名。",
+            "reconnect": "重新连接钱包",
+            "expired": "钱包确认已过期。请重新连接钱包以管理你的 API 密钥。"
+        },
+        "keys": {
+            "title": "API 密钥",
+            "create": "新建密钥",
+            "createFirst": "创建密钥",
+            "limitHint": "已达到密钥数量上限（{max}）。",
+            "usageError": "用量统计加载失败。",
+            "empty": "还没有密钥。创建一个吧：新密钥默认使用 Free 套餐，立即可用。",
+            "untitled": "未命名密钥",
+            "labelPlaceholder": "密钥名称",
+            "rename": "重命名",
+            "secret": "API 密钥",
+            "created": "创建于 {date}",
+            "expiredChip": "{plan} 已过期",
+            "show": "显示",
+            "hide": "隐藏",
+            "copy": "复制",
+            "copied": "已复制",
+            "limit": "限额",
+            "perHour": "{limit} / 小时",
+            "paidUntil": "有效期至",
+            "daysLeft": "剩余 {days} 天",
+            "lifetime": "永久",
+            "thisHour": "本小时",
+            "requests24h": "请求数（24 小时）",
+            "usageFrom": "{hours} 小时前",
+            "usageLimit": "每小时限额",
+            "usageNow": "现在",
+            "usageTip": "{count} 次请求",
+            "referral": "合作伙伴推荐码",
+            "referralHint": "请求中未包含 referral_name 时使用",
+            "noReferral": "无",
+            "extend": "续期",
+            "upgrade": "升级",
+            "upgradeTo": "升级到 {plan}",
+            "upgradeText": "最高 {limit} · {price}",
+            "upgradeButton": "开通 {plan}",
+            "planActive": "{plan} 生效中",
+            "planActiveText": "有效期至 {date} · 剩余 {days} 天。续期即可保持更高限额。",
+            "rotate": "轮换",
+            "revoke": "撤销",
+            "connect": "连接钱包以创建 API 密钥。免费密钥立即可用。",
+            "connectButton": "连接钱包",
+            "connectTitle": "连接你的钱包",
+            "emptyTitle": "API 密钥",
+            "emptyText": "创建你的第一个密钥。它默认使用 Free 套餐，立即可用。",
+            "emptyList": "暂无密钥",
+            "emptyListText": "你的密钥将显示在这里。"
+        },
+        "buy": {
+            "title": "购买套餐",
+            "key": "密钥",
+            "plan": "套餐",
+            "period": "期限",
+            "days": "{days} 天",
+            "validUntil": "有效期至",
+            "total": "总计",
+            "switchNote": "该密钥正在使用另一个付费套餐。其剩余时长将按价格折算为新套餐的时长，并叠加到新的有效期上。",
+            "pay": "支付 {amount}",
+            "cancelled": "交易未发送。",
+            "recipient": "收款地址",
+            "comment": "付款备注",
+            "partial": "已收到 {paid}，共需 {total}。请使用相同的备注发送剩余部分。",
+            "done": "完成",
+            "close": "关闭",
+            "stage": {
+                "sending": {
+                    "title": "请在钱包中确认",
+                    "text": "请核对金额并确认转账。"
+                },
+                "waiting": {
+                    "title": "等待付款",
+                    "text": "转账在链上确认后套餐即会激活，通常在一分钟内完成。你可以关闭此窗口。"
+                },
+                "paid": {
+                    "title": "已支付",
+                    "text": "新限额将在一分钟内生效。"
+                },
+                "manual": {
+                    "title": "套餐未生效",
+                    "text": "付款已到账，但密钥已被撤销或套餐已被移除。请联系支持团队并提供付款备注。"
+                },
+                "timeout": {
+                    "title": "仍未确认",
+                    "text": "付款一到账就会自动生效。如果你尚未发送，则不会扣款。"
+                },
+                "expired": {
+                    "title": "账单已过期",
+                    "text": "此账单已过期。如仍想升级，请关闭此窗口并重新发起付款。"
+                },
+                "retry": {
+                    "title": "付款未发送",
+                    "text": "请在钱包中确认转账以完成此账单。"
+                }
+            }
+        },
+        "invoices": {
+            "title": "付款记录",
+            "date": "日期",
+            "plan": "套餐",
+            "amount": "金额",
+            "statusTitle": "状态",
+            "pay": "支付",
+            "tx": "查看交易",
+            "status": {
+                "PENDING": "待支付",
+                "PAID": "已支付",
+                "MANUAL": "未生效",
+                "EXPIRED": "已过期"
+            }
+        },
+        "partners": {
+            "title": "合作伙伴计划",
+            "add": "创建推荐码",
+            "addShort": "新推荐码",
+            "short": "合作伙伴",
+            "addText": "推荐码立即生效：以 referral_name 传入，或绑定到 API 密钥。",
+            "refName": "推荐码名称",
+            "refNameHint": "3–32 个字符：a–z、0–9、点、短横线、下划线。",
+            "payout": "收款钱包",
+            "payoutHint": "每笔兑换中你的手续费都会发送到此钱包。",
+            "payoutInvalid": "请输入有效的 TON 钱包地址。",
+            "limitHint": "已达到每个钱包最多 {max} 个合作伙伴推荐码的上限。",
+            "upgradeCta": "升级以解锁",
+            "payoutTo": "收款至 {address}",
+            "cancel": "取消",
+            "submit": "创建",
+            "empty": "从通过你的集成完成的兑换中赚取收益。",
+            "benefitFee": "在每笔兑换之上收取你自己的手续费",
+            "benefitKey": "推荐码绑定到 API 密钥，请求无需额外字段",
+            "benefitStats": "路由和交易量统计",
+            "status": {
+                "ACTIVE": "有效",
+                "BLOCKED": "已封禁"
+            },
+            "blockedNote": "该推荐码已被封禁，不再生效。",
+            "configNote": "推荐码钱包将获得 DEX 推荐佣金的 {share}% 以及你的手续费。",
+            "portalNote": "通过此推荐码构建的每笔兑换，你的手续费都会直接发送到收款钱包。",
+            "routes": "路由（30 天）",
+            "volume": "交易量（30 天）",
+            "refFees": "推荐佣金（30 天）",
+            "feeTitle": "你的手续费",
+            "feeHint": "以 GRAM 收取，作为兑换交易中的一条额外消息。",
+            "feePercent": "输入金额百分比",
+            "feeFixed": "固定",
+            "feeMin": "最低",
+            "feeMax": "最高",
+            "feeNoMax": "不设上限",
+            "feeLimits": "百分比最高 {percent}%，金额范围 {min} 至 {max} {symbol}。",
+            "save": "保存手续费",
+            "removeFee": "移除手续费",
+            "feeNone": "未设置",
+            "emptyTitle": "合作伙伴计划",
+            "emptyList": "暂无推荐码",
+            "emptyListText": "你创建的推荐码将显示在这里。"
+        },
+        "about": {
+            "title": "工作原理",
+            "key": {
+                "title": "API 只需一个密钥",
+                "text": "在 X-Api-Key 请求头中传入密钥。聚合器 API 和代币 API 均接受同一个密钥。"
+            },
+            "limits": {
+                "title": "套餐与限额",
+                "text": "限额按密钥、按小时计算。付费套餐还会解锁复杂路由和扩展交易状态。"
+            },
+            "payment": {
+                "title": "链上支付",
+                "text": "使用已连接的钱包以 GRAM 支付。转账确认后套餐即会激活，通常在一分钟内完成。不会自动续费。"
+            }
+        },
+        "mcp": {
+            "title": "MCP Connect",
+            "lead": "使用同一个 API 密钥将 AI 智能体连接到 swap.coffee。智能体的请求计入该密钥的每小时限额。",
+            "endpoint": "服务器",
+            "copyServer": "复制服务器地址",
+            "copy": "复制",
+            "copyKey": "复制密钥",
+            "copied": "已复制",
+            "copyFailed": "复制失败",
+            "clientsLabel": "MCP 客户端",
+            "clients": {
+                "claudeCode": "Claude Code",
+                "codex": "Codex",
+                "antigravity": "Antigravity",
+                "cursor": "Grok Build",
+                "windsurf": "Windsurf",
+                "gemini": "Gemini CLI",
+                "vscode": "VS Code",
+                "claudeDesktop": "Claude Desktop"
+            },
+            "clientHint": {
+                "claudeCode": "在终端中运行该命令。",
+                "codex": "添加到 ~/.codex/config.toml：Codex 应用、CLI 和 IDE 扩展共用此文件。",
+                "antigravity": "添加到 ~/.gemini/config/mcp_config.json。在 IDE 中：MCP Servers → Manage MCP Servers → View raw config。",
+                "cursor": "Grok Build（原 Cursor）：添加到 ~/.cursor/mcp.json，或一键安装。",
+                "windsurf": "在 Cascade 中打开 MCP 菜单 → Open MCP config file，添加服务器后点击刷新。编辑器的 MCP 发现功能则读取它自己的文件：~/.codeium/windsurf/mcp_config.json（Next 版本为 windsurf-next），并需在 chat.mcp.discovery.enabled 中开启 Devin 配置来源。",
+                "gemini": "在项目文件夹中运行该命令：它会将服务器添加到 .gemini/settings.json。",
+                "vscode": "VS Code 中的 GitHub Copilot：添加到 ~/.copilot/mcp-config.json，或一键安装。",
+                "claudeDesktop": "Claude Desktop 没有用于远程服务器的配置文件：打开 Customize → Connectors → Add → Add custom connector，并按所示填写各字段。"
+            },
+            "install": "添加到 {client}",
+            "keyInserted": "复制时会自动填入你的 API 密钥。",
+            "keyPlaceholder": "将 YOUR_API_KEY 替换为你的密钥。",
+            "featuresTitle": "智能体能做什么",
+            "groups": {
+                "read": {
+                    "title": "读取",
+                    "badge": "只读"
+                },
+                "trade": {
+                    "title": "交易",
+                    "badge": "需在钱包中确认"
+                },
+                "manage": {
+                    "title": "管理",
+                    "badge": "直接生效"
+                }
+            },
+            "features": {
+                "market": "代币、价格、池和交易",
+                "portfolio": "钱包投资组合",
+                "history": "你的兑换历史",
+                "swaps": "在 TON DEX 间以最佳路由兑换",
+                "orders": "限价单和定投",
+                "claims": "领取奖励",
+                "pipes": "创建和管理 Pipes",
+                "settings": "账户设置"
+            },
+            "promptsTitle": "试试这样问",
+            "prompts": {
+                "route": "用 100 TON 兑换 USDT 的最佳路由是什么？",
+                "portfolio": "显示我的投资组合和可领取的奖励",
+                "dca": "每天用 10 TON 买入 USDT"
+            },
+            "keyNote": "请妥善保管密钥：它可以访问通过 MCP 连接的钱包。"
+        },
+        "confirm": {
+            "cancel": "取消",
+            "rotate": {
+                "title": "轮换密钥",
+                "text": "该密钥将生成新的密钥值并保留其套餐。当前密钥值将在一分钟内失效，请在你的集成中及时更新。",
+                "button": "轮换"
+            },
+            "revoke": {
+                "title": "撤销密钥",
+                "text": "使用此密钥的请求将被拒绝，其已付费时长也将作废。此操作无法恢复。",
+                "button": "撤销"
+            }
+        }
     }
 }

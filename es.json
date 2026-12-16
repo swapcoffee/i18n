@@ -2975,5 +2975,297 @@
                 }
             }
         }
+    },
+    "developers": {
+        "title": "API & MCP Connect",
+        "subtitle": "Enrutamiento de swaps y datos de tokens para tu app o agente de IA.\nUna sola clave API, gratis para empezar.",
+        "apiReference": "Referencia API",
+        "docs": "Documentación",
+        "stats": {
+            "free": "gratis por hora",
+            "top": "máx. por hora",
+            "payment": "pago on-chain"
+        },
+        "plans": {
+            "title": "Planes",
+            "current": "Tu plan",
+            "featured": "Recomendado",
+            "forever": "/ para siempre",
+            "perDays": "/ {days} días",
+            "includedFree": "Incluido gratis:",
+            "everythingIn": "Todo lo de {plan}, y además:",
+            "multiplier": "{times}x de capacidad",
+            "baseThroughput": "Capacidad base",
+            "perHour": "{limit} solicitudes / hora",
+            "unlimited": "Solicitudes ilimitadas",
+            "capabilities": "Funciones",
+            "expiryNote": "Cuando termina un plan de pago, tu clave sigue funcionando con el límite del plan Free.",
+            "baseApi": "Acceso a las API del agregador y de tokens",
+            "maxKeysOne": "1 clave API",
+            "basePartners": "Referidos de socio y comisiones de swap personalizadas",
+            "complexRoutes": "Rutas complejas: más divisiones y saltos",
+            "extendedStatus": "Estado de transacción ampliado",
+            "cycles": "Rutas cíclicas (mismo token de entrada y salida)",
+            "get": "Obtener {plan}",
+            "extend": "Extender",
+            "getKey": "Obtener clave gratis",
+            "keyCreated": "Clave gratis ya creada"
+        },
+        "signin": {
+            "title": "Reconecta tu wallet para gestionar las claves API",
+            "text": "La confirmación de la wallet ha expirado. Para reconectarla basta con una firma.",
+            "missing": "Inicia sesión con tu wallet para gestionar las claves API. Para reconectarla basta con una firma.",
+            "reconnect": "Reconectar wallet",
+            "expired": "La confirmación de la wallet ha expirado. Reconecta la wallet para gestionar tus claves API."
+        },
+        "keys": {
+            "title": "Claves API",
+            "create": "Nueva clave",
+            "createFirst": "Crear una clave",
+            "limitHint": "Límite de claves alcanzado ({max}).",
+            "usageError": "No se pudieron cargar las estadísticas de uso.",
+            "empty": "Aún no tienes claves. Crea una: empieza con el plan Free y funciona de inmediato.",
+            "untitled": "Clave sin nombre",
+            "labelPlaceholder": "Nombre de la clave",
+            "rename": "Renombrar",
+            "secret": "Clave API",
+            "created": "Creada el {date}",
+            "expiredChip": "{plan} expirado",
+            "show": "Mostrar",
+            "hide": "Ocultar",
+            "copy": "Copiar",
+            "copied": "Copiado",
+            "limit": "Límite",
+            "perHour": "{limit} / hora",
+            "paidUntil": "Pagado hasta",
+            "daysLeft": "quedan {days} d",
+            "lifetime": "De por vida",
+            "thisHour": "Esta hora",
+            "requests24h": "Solicitudes, 24 h",
+            "usageFrom": "hace {hours} h",
+            "usageLimit": "límite por hora",
+            "usageNow": "ahora",
+            "usageTip": "{count} solicitudes",
+            "referral": "Referido de socio",
+            "referralHint": "Se usa cuando la solicitud no incluye referral_name",
+            "noReferral": "Ninguno",
+            "extend": "Extender",
+            "upgrade": "Mejorar",
+            "upgradeTo": "Pasa a {plan}",
+            "upgradeText": "Hasta {limit} · {price}",
+            "upgradeButton": "Obtener {plan}",
+            "planActive": "{plan} está activo",
+            "planActiveText": "Pagado hasta el {date} · quedan {days} d. Extiéndelo para mantener el límite más alto.",
+            "rotate": "Rotar",
+            "revoke": "Revocar",
+            "connect": "Conecta una wallet para crear claves API. Una clave gratis funciona de inmediato.",
+            "connectButton": "Conectar wallet",
+            "connectTitle": "Conecta tu wallet",
+            "emptyTitle": "Claves API",
+            "emptyText": "Crea tu primera clave. Empieza con el plan Free y funciona de inmediato.",
+            "emptyList": "Aún no hay claves",
+            "emptyListText": "Tus claves aparecerán aquí."
+        },
+        "buy": {
+            "title": "Comprar un plan",
+            "key": "Clave",
+            "plan": "Plan",
+            "period": "Periodo",
+            "days": "{days} días",
+            "validUntil": "Pagado hasta",
+            "total": "Total",
+            "switchNote": "La clave tiene otro plan de pago. Su tiempo restante se convierte al nuevo plan según el precio y se suma al nuevo periodo.",
+            "pay": "Pagar {amount}",
+            "cancelled": "La transacción no se envió.",
+            "recipient": "Dirección de destino",
+            "comment": "Comentario del pago",
+            "partial": "Recibido {paid} de {total}. Envía el resto con el mismo comentario.",
+            "done": "Listo",
+            "close": "Cerrar",
+            "stage": {
+                "sending": {
+                    "title": "Confirma en tu wallet",
+                    "text": "Revisa el monto y confirma la transferencia."
+                },
+                "waiting": {
+                    "title": "Esperando el pago",
+                    "text": "El plan se activa cuando la transferencia se confirma on-chain, normalmente en un minuto. Puedes cerrar esta ventana."
+                },
+                "paid": {
+                    "title": "Pagado",
+                    "text": "Los nuevos límites se aplican en un minuto."
+                },
+                "manual": {
+                    "title": "El plan no se aplicó",
+                    "text": "El pago llegó, pero la clave fue revocada o el plan se eliminó. Contacta con soporte e indica el comentario del pago."
+                },
+                "timeout": {
+                    "title": "Aún sin confirmar",
+                    "text": "El pago se aplicará automáticamente en cuanto llegue. Si no lo enviaste, no se cobra nada."
+                },
+                "expired": {
+                    "title": "Factura expirada",
+                    "text": "Esta factura ha expirado. Cierra esta ventana y crea un nuevo pago si aún quieres mejorar tu plan."
+                },
+                "retry": {
+                    "title": "Pago no enviado",
+                    "text": "Confirma la transferencia en tu wallet para completar esta factura."
+                }
+            }
+        },
+        "invoices": {
+            "title": "Pagos",
+            "date": "Fecha",
+            "plan": "Plan",
+            "amount": "Monto",
+            "statusTitle": "Estado",
+            "pay": "Pagar",
+            "tx": "Abrir la transacción",
+            "status": {
+                "PENDING": "Pendiente",
+                "PAID": "Pagado",
+                "MANUAL": "No aplicado",
+                "EXPIRED": "Expirado"
+            }
+        },
+        "partners": {
+            "title": "Programa de socios",
+            "add": "Crear un referido",
+            "addShort": "Nuevo referido",
+            "short": "Socios",
+            "addText": "El referido funciona de inmediato: pásalo como referral_name o vincúlalo a una clave API.",
+            "refName": "Nombre del referido",
+            "refNameHint": "De 3 a 32 caracteres: a–z, 0–9, punto, guion, guion bajo.",
+            "payout": "Wallet de cobro",
+            "payoutHint": "Tu comisión se envía a esta wallet con cada swap.",
+            "payoutInvalid": "Introduce una dirección de wallet TON válida.",
+            "limitHint": "Has alcanzado el máximo de {max} referidos de socio por wallet.",
+            "upgradeCta": "Mejora para desbloquear",
+            "payoutTo": "Cobros a {address}",
+            "cancel": "Cancelar",
+            "submit": "Crear",
+            "empty": "Gana con los swaps hechos a través de tu integración.",
+            "benefitFee": "Tu propia comisión en cada swap",
+            "benefitKey": "Un referido vinculado a la clave API, sin campos extra en las solicitudes",
+            "benefitStats": "Estadísticas de rutas y volumen",
+            "status": {
+                "ACTIVE": "Activo",
+                "BLOCKED": "Bloqueado"
+            },
+            "blockedNote": "El referido está bloqueado y ya no funciona.",
+            "configNote": "La wallet del referido recibe el {share}% de las comisiones de referido de los DEX y tu propia comisión.",
+            "portalNote": "Tu propia comisión va directamente a la wallet de cobro con cada swap generado con este referido.",
+            "routes": "Rutas, 30 d",
+            "volume": "Volumen, 30 d",
+            "refFees": "Comisiones ref., 30 d",
+            "feeTitle": "Tu comisión",
+            "feeHint": "Se cobra en GRAM como un mensaje adicional de la transacción de swap.",
+            "feePercent": "% del monto de entrada",
+            "feeFixed": "Fija",
+            "feeMin": "Mínima",
+            "feeMax": "Máxima",
+            "feeNoMax": "Sin límite",
+            "feeLimits": "Porcentaje de hasta {percent}%, montos de {min} a {max} {symbol}.",
+            "save": "Guardar comisión",
+            "removeFee": "Eliminar comisión",
+            "feeNone": "sin definir",
+            "emptyTitle": "Programa de socios",
+            "emptyList": "Aún no hay referidos",
+            "emptyListText": "Los referidos que crees aparecerán aquí."
+        },
+        "about": {
+            "title": "Cómo funciona",
+            "key": {
+                "title": "Una clave para la API",
+                "text": "Pasa la clave en el encabezado X-Api-Key. La misma clave sirve para la API del agregador y la API de tokens."
+            },
+            "limits": {
+                "title": "Planes y límites",
+                "text": "El límite se cuenta por clave y por hora. Los planes de pago también desbloquean rutas complejas y el estado de transacción ampliado."
+            },
+            "payment": {
+                "title": "Pago on-chain",
+                "text": "Paga en GRAM desde la wallet conectada. El plan se activa cuando se confirma la transferencia, normalmente en un minuto. No hay renovación automática."
+            }
+        },
+        "mcp": {
+            "title": "MCP Connect",
+            "lead": "Conecta un agente de IA a swap.coffee con la misma clave API. Las solicitudes del agente cuentan para el límite por hora de la clave.",
+            "endpoint": "Servidor",
+            "copyServer": "Copiar URL del servidor",
+            "copy": "Copiar",
+            "copyKey": "Copiar clave",
+            "copied": "Copiado",
+            "copyFailed": "No se pudo copiar",
+            "clientsLabel": "Cliente MCP",
+            "clients": {
+                "claudeCode": "Claude Code",
+                "codex": "Codex",
+                "antigravity": "Antigravity",
+                "cursor": "Grok Build",
+                "windsurf": "Windsurf",
+                "gemini": "Gemini CLI",
+                "vscode": "VS Code",
+                "claudeDesktop": "Claude Desktop"
+            },
+            "clientHint": {
+                "claudeCode": "Ejecuta el comando en una terminal.",
+                "codex": "Añádelo a ~/.codex/config.toml: la app de Codex, la CLI y la extensión del IDE lo comparten.",
+                "antigravity": "Añádelo a ~/.gemini/config/mcp_config.json. En el IDE: MCP Servers → Manage MCP Servers → View raw config.",
+                "cursor": "Grok Build (antes Cursor): añádelo a ~/.cursor/mcp.json o instálalo con un clic.",
+                "windsurf": "En Cascade, abre el menú MCP → Open MCP config file, añade el servidor y pulsa actualizar. El descubrimiento MCP del editor lee en cambio su propio archivo: ~/.codeium/windsurf/mcp_config.json (windsurf-next para Next), con la fuente de configuraciones de Devin activada en chat.mcp.discovery.enabled.",
+                "gemini": "Ejecuta el comando en la carpeta de tu proyecto: añade el servidor a .gemini/settings.json.",
+                "vscode": "GitHub Copilot en VS Code: añádelo a ~/.copilot/mcp-config.json o instálalo con un clic.",
+                "claudeDesktop": "Claude Desktop no tiene archivo de configuración para servidores remotos: abre Customize → Connectors → Add → Add custom connector y rellena los campos como se muestra."
+            },
+            "install": "Añadir a {client}",
+            "keyInserted": "Tu clave API se inserta al copiar.",
+            "keyPlaceholder": "Sustituye YOUR_API_KEY por tu clave.",
+            "featuresTitle": "Qué puede hacer el agente",
+            "groups": {
+                "read": {
+                    "title": "Leer",
+                    "badge": "Solo lectura"
+                },
+                "trade": {
+                    "title": "Operar",
+                    "badge": "Confirmas en la wallet"
+                },
+                "manage": {
+                    "title": "Gestionar",
+                    "badge": "Se aplica directamente"
+                }
+            },
+            "features": {
+                "market": "Tokens, precios, pools y operaciones",
+                "portfolio": "Portafolios de wallets",
+                "history": "Tu historial de swaps",
+                "swaps": "Swaps por la mejor ruta entre los DEX de TON",
+                "orders": "Órdenes límite y DCA",
+                "claims": "Reclamar recompensas",
+                "pipes": "Crear y gestionar Pipes",
+                "settings": "Ajustes de la cuenta"
+            },
+            "promptsTitle": "Prueba a preguntar",
+            "prompts": {
+                "route": "¿Cuál es la mejor ruta para hacer swap de 100 TON a USDT?",
+                "portfolio": "Muestra mi portafolio y lo que puedo reclamar",
+                "dca": "Compra USDT con 10 TON cada día"
+            },
+            "keyNote": "Mantén la clave en privado: da acceso a la wallet conectada mediante MCP."
+        },
+        "confirm": {
+            "cancel": "Cancelar",
+            "rotate": {
+                "title": "Rotar la clave",
+                "text": "La clave recibe un nuevo secreto y conserva su plan. El secreto actual deja de funcionar en un minuto; actualízalo en tu integración.",
+                "button": "Rotar"
+            },
+            "revoke": {
+                "title": "Revocar la clave",
+                "text": "Las solicitudes con esta clave serán rechazadas y se perderá su tiempo pagado. Esta acción no se puede deshacer.",
+                "button": "Revocar"
+            }
+        }
     }
 }

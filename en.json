@@ -2980,5 +2980,297 @@
                 }
             }
         }
+    },
+    "developers": {
+        "title": "API & MCP Connect",
+        "subtitle": "Swap routing and token data for your app or AI agent.\nOne API key, free to start.",
+        "apiReference": "API reference",
+        "docs": "Documentation",
+        "stats": {
+            "free": "free per hour",
+            "top": "max per hour",
+            "payment": "on-chain payment"
+        },
+        "plans": {
+            "title": "Plans",
+            "current": "Your plan",
+            "featured": "Recommended",
+            "forever": "/ forever",
+            "perDays": "/ {days} days",
+            "includedFree": "Included for free:",
+            "everythingIn": "Everything in {plan}, and:",
+            "multiplier": "{times}x throughput",
+            "baseThroughput": "Base throughput",
+            "perHour": "{limit} requests / hour",
+            "unlimited": "No request limit",
+            "capabilities": "Capabilities",
+            "expiryNote": "When a paid plan ends, your key keeps working on the Free limit.",
+            "baseApi": "Aggregator & Tokens API access",
+            "maxKeysOne": "1 API key",
+            "basePartners": "Partner referrals & custom swap fees",
+            "complexRoutes": "Complex routes: more splits and hops",
+            "extendedStatus": "Extended transaction status",
+            "cycles": "Cyclic routes (same input & output token)",
+            "get": "Get {plan}",
+            "extend": "Extend",
+            "getKey": "Get free key",
+            "keyCreated": "Free key already created"
+        },
+        "signin": {
+            "title": "Reconnect your wallet to manage API keys",
+            "text": "The wallet confirmation has expired. Reconnecting takes one signature.",
+            "missing": "Sign in with your wallet to manage API keys. Reconnecting takes one signature.",
+            "reconnect": "Reconnect wallet",
+            "expired": "The wallet confirmation has expired. Reconnect the wallet to manage your API keys."
+        },
+        "keys": {
+            "title": "API keys",
+            "create": "New key",
+            "createFirst": "Create a key",
+            "limitHint": "Key limit reached ({max}).",
+            "usageError": "Failed to load usage stats.",
+            "empty": "No keys yet. Create one — it starts on the Free plan and works right away.",
+            "untitled": "Untitled key",
+            "labelPlaceholder": "Key name",
+            "rename": "Rename",
+            "secret": "API key",
+            "created": "Created {date}",
+            "expiredChip": "{plan} expired",
+            "show": "Show",
+            "hide": "Hide",
+            "copy": "Copy",
+            "copied": "Copied",
+            "limit": "Limit",
+            "perHour": "{limit} / hour",
+            "paidUntil": "Paid until",
+            "daysLeft": "{days} d left",
+            "lifetime": "Lifetime",
+            "thisHour": "This hour",
+            "requests24h": "Requests, 24 h",
+            "usageFrom": "{hours} h ago",
+            "usageLimit": "hourly limit",
+            "usageNow": "now",
+            "usageTip": "{count} requests",
+            "referral": "Partner referral",
+            "referralHint": "Used when a request has no referral_name",
+            "noReferral": "None",
+            "extend": "Extend",
+            "upgrade": "Upgrade",
+            "upgradeTo": "Upgrade to {plan}",
+            "upgradeText": "Up to {limit} · {price}",
+            "upgradeButton": "Get {plan}",
+            "planActive": "{plan} is active",
+            "planActiveText": "Paid until {date} · {days} d left. Extend to keep the higher limit.",
+            "rotate": "Rotate",
+            "revoke": "Revoke",
+            "connect": "Connect a wallet to create API keys. A free key works right away.",
+            "connectButton": "Connect wallet",
+            "connectTitle": "Connect your wallet",
+            "emptyTitle": "API keys",
+            "emptyText": "Create your first key. It starts on the Free plan and works right away.",
+            "emptyList": "No keys yet",
+            "emptyListText": "Your keys will appear here."
+        },
+        "buy": {
+            "title": "Buy a plan",
+            "key": "Key",
+            "plan": "Plan",
+            "period": "Period",
+            "days": "{days} days",
+            "validUntil": "Paid until",
+            "total": "Total",
+            "switchNote": "The key is on another paid plan. Its remaining time is converted to the new plan by price and added on top.",
+            "pay": "Pay {amount}",
+            "cancelled": "The transaction was not sent.",
+            "recipient": "Recipient address",
+            "comment": "Payment comment",
+            "partial": "Received {paid} of {total}. Send the rest with the same comment.",
+            "done": "Done",
+            "close": "Close",
+            "stage": {
+                "sending": {
+                    "title": "Confirm in your wallet",
+                    "text": "Check the amount and confirm the transfer."
+                },
+                "waiting": {
+                    "title": "Waiting for the payment",
+                    "text": "The plan is activated once the transfer is confirmed on-chain, usually within a minute. You can close this window."
+                },
+                "paid": {
+                    "title": "Paid",
+                    "text": "The new limits apply within a minute."
+                },
+                "manual": {
+                    "title": "The plan was not applied",
+                    "text": "The payment arrived, but the key was revoked or the plan was removed. Contact support and mention the payment comment."
+                },
+                "timeout": {
+                    "title": "Still not confirmed",
+                    "text": "The payment will be applied automatically as soon as it arrives. If you have not sent it, nothing is charged."
+                },
+                "expired": {
+                    "title": "Invoice expired",
+                    "text": "This invoice has expired. Close this window and create a new payment if you still want to upgrade."
+                },
+                "retry": {
+                    "title": "Payment not sent",
+                    "text": "Confirm the transfer in your wallet to complete this invoice."
+                }
+            }
+        },
+        "invoices": {
+            "title": "Payments",
+            "date": "Date",
+            "plan": "Plan",
+            "amount": "Amount",
+            "statusTitle": "Status",
+            "pay": "Pay",
+            "tx": "Open the transaction",
+            "status": {
+                "PENDING": "Pending",
+                "PAID": "Paid",
+                "MANUAL": "Not applied",
+                "EXPIRED": "Expired"
+            }
+        },
+        "partners": {
+            "title": "Partner program",
+            "add": "Create a referral",
+            "addShort": "New referral",
+            "short": "Partners",
+            "addText": "The referral works right away: pass it as referral_name or bind it to an API key.",
+            "refName": "Referral name",
+            "refNameHint": "3–32 characters: a–z, 0–9, dot, dash, underscore.",
+            "payout": "Payout wallet",
+            "payoutHint": "Your fee is sent to this wallet with every swap.",
+            "payoutInvalid": "Enter a valid TON wallet address.",
+            "limitHint": "Maximum of {max} partner referrals per wallet reached.",
+            "upgradeCta": "Upgrade to unlock",
+            "payoutTo": "Payouts to {address}",
+            "cancel": "Cancel",
+            "submit": "Create",
+            "empty": "Earn on swaps made through your integration.",
+            "benefitFee": "Your own fee on top of every swap",
+            "benefitKey": "A referral bound to the API key, no extra request fields",
+            "benefitStats": "Routes and volume statistics",
+            "status": {
+                "ACTIVE": "Active",
+                "BLOCKED": "Blocked"
+            },
+            "blockedNote": "The referral is blocked and no longer works.",
+            "configNote": "The referral wallet receives {share}% of DEX referral fees and your own fee.",
+            "portalNote": "Your own fee goes straight to the payout wallet with every swap built with this referral.",
+            "routes": "Routes, 30 d",
+            "volume": "Volume, 30 d",
+            "refFees": "Referral fees, 30 d",
+            "feeTitle": "Your fee",
+            "feeHint": "Charged in GRAM as an extra message of the swap transaction.",
+            "feePercent": "Percent of input",
+            "feeFixed": "Fixed",
+            "feeMin": "Minimum",
+            "feeMax": "Maximum",
+            "feeNoMax": "No limit",
+            "feeLimits": "Percent up to {percent}%, amounts from {min} to {max} {symbol}.",
+            "save": "Save fee",
+            "removeFee": "Remove fee",
+            "feeNone": "not set",
+            "emptyTitle": "Partner program",
+            "emptyList": "No referrals yet",
+            "emptyListText": "Referrals you create will appear here."
+        },
+        "about": {
+            "title": "How it works",
+            "key": {
+                "title": "One key for the API",
+                "text": "Pass the key in the X-Api-Key header. The same key is accepted by the aggregator API and the tokens API."
+            },
+            "limits": {
+                "title": "Plans and limits",
+                "text": "The limit is counted per key and per hour. Paid plans also unlock complex routes and the extended transaction status."
+            },
+            "payment": {
+                "title": "On-chain payment",
+                "text": "Pay in GRAM from the connected wallet. The plan is activated once the transfer is confirmed, usually within a minute. There is no auto‑renewal."
+            }
+        },
+        "mcp": {
+            "title": "MCP Connect",
+            "lead": "Connect an AI agent to swap.coffee with the same API key. The agent's requests count towards the key's hourly limit.",
+            "endpoint": "Server",
+            "copyServer": "Copy server URL",
+            "copy": "Copy",
+            "copyKey": "Copy key",
+            "copied": "Copied",
+            "copyFailed": "Copy failed",
+            "clientsLabel": "MCP client",
+            "clients": {
+                "claudeCode": "Claude Code",
+                "codex": "Codex",
+                "antigravity": "Antigravity",
+                "cursor": "Grok Build",
+                "windsurf": "Windsurf",
+                "gemini": "Gemini CLI",
+                "vscode": "VS Code",
+                "claudeDesktop": "Claude Desktop"
+            },
+            "clientHint": {
+                "claudeCode": "Run the command in a terminal.",
+                "codex": "Add to ~/.codex/config.toml: the Codex app, CLI and IDE extension share it.",
+                "antigravity": "Add to ~/.gemini/config/mcp_config.json. In the IDE: MCP Servers → Manage MCP Servers → View raw config.",
+                "cursor": "Grok Build (ex Cursor): add to ~/.cursor/mcp.json or install in one click.",
+                "windsurf": "In Cascade, open the MCP menu → Open MCP config file, add the server and press refresh. The editor's MCP discovery reads its own file instead: ~/.codeium/windsurf/mcp_config.json (windsurf-next for Next) with the Devin configurations source on in chat.mcp.discovery.enabled.",
+                "gemini": "Run the command in your project folder: it adds the server to .gemini/settings.json.",
+                "vscode": "GitHub Copilot in VS Code: add to ~/.copilot/mcp-config.json or install in one click.",
+                "claudeDesktop": "Claude Desktop has no config file for remote servers: open Customize → Connectors → Add → Add custom connector and fill in the fields as shown."
+            },
+            "install": "Add to {client}",
+            "keyInserted": "Your API key is inserted when you copy.",
+            "keyPlaceholder": "Replace YOUR_API_KEY with your key.",
+            "featuresTitle": "What the agent can do",
+            "groups": {
+                "read": {
+                    "title": "Read",
+                    "badge": "Read-only"
+                },
+                "trade": {
+                    "title": "Trade",
+                    "badge": "You confirm in wallet"
+                },
+                "manage": {
+                    "title": "Manage",
+                    "badge": "Applied directly"
+                }
+            },
+            "features": {
+                "market": "Tokens, prices, pools and trades",
+                "portfolio": "Wallet portfolios",
+                "history": "Your swap history",
+                "swaps": "Swaps at the best route across TON DEXes",
+                "orders": "Limit and DCA orders",
+                "claims": "Reward claims",
+                "pipes": "Create and manage Pipes",
+                "settings": "Account settings"
+            },
+            "promptsTitle": "Try asking",
+            "prompts": {
+                "route": "What's the best route to swap 100 TON for USDT?",
+                "portfolio": "Show my portfolio and what I can claim",
+                "dca": "Buy USDT with 10 TON every day"
+            },
+            "keyNote": "Keep the key private: it gives access to the wallet connected through MCP."
+        },
+        "confirm": {
+            "cancel": "Cancel",
+            "rotate": {
+                "title": "Rotate the key",
+                "text": "The key gets a new secret and keeps its plan. The current secret stops working within a minute, update it in your integration.",
+                "button": "Rotate"
+            },
+            "revoke": {
+                "title": "Revoke the key",
+                "text": "Requests with this key will be rejected, and its paid time will be lost. This cannot be undone.",
+                "button": "Revoke"
+            }
+        }
     }
 }
