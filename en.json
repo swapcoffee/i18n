@@ -1227,7 +1227,7 @@
         "swapVia": "Swap via",
         "selectChainAndToken": "Select Chain and Token",
         "best": "Best",
-        "warn": "Warn",
+        "warn": "Warning",
         "invalidAddress": "This wallet address seems off. Try again.",
         "correctAddress": "Looks good — address saved.",
         "depositInfo": "Deposit address to transfer funds",
@@ -1238,16 +1238,20 @@
         "errors": {
             "noProvidersFound": "No providers found",
             "pleaseTryAgain": "Please try again with another token or amount",
-            "ratesError": "Updated Rates Error. Try again"
+            "ratesError": "Failed to update rates. Try again",
+            "belowMinDeposit": "Minimum deposit for this route is {amount}"
         },
         "buttons": {
-            "notAvailableProviders": "Not available providers",
+            "notAvailableProviders": "No available providers",
             "selectProvider": "Select provider",
             "findProvider": "Finding providers...",
             "enterAmount": "Enter amount",
             "connectTonWallet": "Connect TON Wallet",
             "connectMultiWallet": "Connect Multichain Wallet",
-            "enterReceiverAddress": "Set Receiver Address"
+            "enterReceiverAddress": "Set Receiver Address",
+            "reconnectTonWallet": "Reconnect TON Wallet to Sign In",
+            "creatingBridge": "Creating bridge...",
+            "minDeposit": "Min: {amount}"
         },
         "bridgePopup": {
             "chainTitle": "Chain List",
@@ -1281,7 +1285,72 @@
             "minimumReceived": "Minimum received",
             "receiverAddress": "Receiver address",
             "estimatedTime": "Estimated time",
-            "estimatedFee": "Estimated fee"
+            "estimatedFee": "Estimated fee",
+            "routeDetails": "Route details",
+            "route": "Route",
+            "serviceFee": "Service fee",
+            "networkGas": "Network gas",
+            "minDeposit": "Minimum deposit"
+        },
+        "modeDesc": "Cross-chain transfer between networks",
+        "settings": {
+            "gasDropTitle": "Gas for recipient",
+            "gasDropHint": "Deliver a small amount of native coin to the recipient address if it has no gas.",
+            "gasDropAuto": "Auto",
+            "gasDropOff": "Off",
+            "gasDropFixed": "Fixed"
+        },
+        "providers": {
+            "autoBest": "Use best route automatically"
+        },
+        "receiver": {
+            "hint": "Enter the recipient address on {chain} or fill it from your wallet.",
+            "memoLabel": "Memo / tag (optional, for exchange deposits)",
+            "memoPlaceholder": "Enter memo or comment"
+        },
+        "order": {
+            "title": "Bridge transfer",
+            "open": "View",
+            "provisioningTitle": "Preparing deposit address...",
+            "provisioningHint": "Setting up your cross-chain route. This usually takes a few seconds.",
+            "depositAddressLabel": "Send {symbol} on {chain} to",
+            "showQr": "Show QR",
+            "hideQr": "Hide QR",
+            "copy": "Copy",
+            "copied": "Copied",
+            "exactAmount": "Amount to send",
+            "sendTon": "Send {amount} via TON Wallet",
+            "sendEvm": "Send {amount} via Wallet",
+            "sendTron": "Send {amount} via TronLink",
+            "confirmInWallet": "Confirm in wallet...",
+            "iveSent": "I've sent the funds",
+            "checkingDeposit": "Checking...",
+            "scanningDeposit": "Scanning blockchain...",
+            "expiresInHours": "Expires in {h}h {m}m",
+            "expiresInMins": "Expires in {m}m",
+            "progressTitle": "Transfer progress",
+            "waitingStep": "Waiting",
+            "expiredHint": "This bridge order expired before a deposit was detected. If you sent funds late, you can recover them below.",
+            "resume": "Resume",
+            "recoverFunds": "Recover funds",
+            "recoverHint": "Return funds to your source address or withdraw them to a custom address in the station's network.",
+            "recoverReturn": "Return to source",
+            "recoverWithdraw": "Withdraw to address",
+            "recoverAddressPlaceholder": "Recipient address on station network",
+            "recoverSubmit": "Start recovery",
+            "recoverStarted": "Recovery started — status will update shortly.",
+            "savePipeHint": "Use this route often? Save it as a permanent Pipe address.",
+            "savePipeButton": "Save as permanent Pipe",
+            "savedAsPipe": "Saved to My Pipes!",
+            "openPipes": "Open Pipes",
+            "status": {
+                "PROVISIONING": "Preparing",
+                "AWAITING_DEPOSIT": "Awaiting deposit",
+                "IN_PROGRESS": "In progress",
+                "COMPLETED": "Completed",
+                "ERROR": "Needs attention",
+                "EXPIRED": "Expired"
+            }
         }
     },
     "newPool": {

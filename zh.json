@@ -1217,21 +1217,22 @@
         "from": "从",
         "to": "到",
         "providersList": "提供商列表",
-        "swapVia": "交换通过",
+        "swapVia": "兑换渠道",
         "selectChainAndToken": "选择链和代币",
         "best": "最佳",
         "warn": "警告",
         "invalidAddress": "此钱包地址似乎有误。请再试一次。",
         "correctAddress": "看起来不错——地址已保存。",
-        "depositInfo": "存款地址以转移资金",
+        "depositInfo": "充值地址",
         "addressCopied": "地址已复制！",
         "addressNotCopied": "地址未复制",
         "tokensMustBeSendingSoon": "代币将很快记入您的钱包。",
-        "awaitingDeposit": "等待存款",
+        "awaitingDeposit": "等待充值",
         "errors": {
             "noProvidersFound": "未找到提供商",
             "pleaseTryAgain": "请尝试使用其他代币或金额重试",
-            "ratesError": "更新汇率时出错。请重试"
+            "ratesError": "更新汇率时出错。请重试",
+            "belowMinDeposit": "该路由的最低充值为 {amount}"
         },
         "buttons": {
             "notAvailableProviders": "无可用提供商",
@@ -1240,7 +1241,10 @@
             "enterAmount": "输入金额",
             "connectTonWallet": "连接 TON 钱包",
             "connectMultiWallet": "连接多链钱包",
-            "enterReceiverAddress": "输入接收地址"
+            "enterReceiverAddress": "输入接收地址",
+            "reconnectTonWallet": "重新连接 TON 钱包以登录",
+            "creatingBridge": "正在创建跨链单...",
+            "minDeposit": "最低：{amount}"
         },
         "bridgePopup": {
             "chainTitle": "链列表",
@@ -1248,14 +1252,14 @@
             "bridgeSearchInput": "按名称搜索",
             "list": {
                 "allChains": "所有链",
-                "All": "所有",
+                "All": "全部",
                 "Popular": "热门",
                 "Promo": "促销",
                 "Layer-2": "Layer-2",
                 "EVM": "EVM"
             },
             "tokens": {
-                "All": "所有",
+                "All": "全部",
                 "Trending": "趋势",
                 "Gainers": "涨幅",
                 "Losers": "跌幅"
@@ -1274,7 +1278,72 @@
             "minimumReceived": "最低接收",
             "receiverAddress": "接收地址",
             "estimatedTime": "预计时间",
-            "estimatedFee": "预计费用"
+            "estimatedFee": "预计费用",
+            "routeDetails": "路由详情",
+            "route": "路由",
+            "serviceFee": "服务费",
+            "networkGas": "网络 Gas",
+            "minDeposit": "最低充值"
+        },
+        "modeDesc": "跨链资产转移",
+        "settings": {
+            "gasDropTitle": "接收方 Gas 补贴",
+            "gasDropHint": "当接收地址缺少 Gas 时，附带发送少量目标链原生币。",
+            "gasDropAuto": "自动",
+            "gasDropOff": "关闭",
+            "gasDropFixed": "固定"
+        },
+        "providers": {
+            "autoBest": "自动选择最优路由"
+        },
+        "receiver": {
+            "hint": "请输入 {chain} 网络的接收地址，或从钱包自动填入。",
+            "memoLabel": "Memo / 标签（可选，用于交易所充值）",
+            "memoPlaceholder": "输入 Memo 或备注"
+        },
+        "order": {
+            "title": "跨链转账",
+            "open": "查看",
+            "provisioningTitle": "正在准备充值地址...",
+            "provisioningHint": "正在配置跨链通道，通常仅需几秒钟。",
+            "depositAddressLabel": "请将 {chain} 链上的 {symbol} 转入",
+            "showQr": "显示二维码",
+            "hideQr": "隐藏二维码",
+            "copy": "复制",
+            "copied": "已复制",
+            "exactAmount": "发送数量",
+            "sendTon": "使用 TON 钱包发送 {amount}",
+            "sendEvm": "使用钱包发送 {amount}",
+            "sendTron": "使用 TronLink 发送 {amount}",
+            "confirmInWallet": "请在钱包中确认...",
+            "iveSent": "我已转账",
+            "checkingDeposit": "检查中...",
+            "scanningDeposit": "正在扫描链上交易...",
+            "expiresInHours": "{h} 小时 {m} 分钟后过期",
+            "expiresInMins": "{m} 分钟后过期",
+            "progressTitle": "转账进度",
+            "waitingStep": "等待中",
+            "expiredHint": "此跨链订单在检测到充值前已过期。如果您稍后进行了转账，可在下方找回资金。",
+            "resume": "继续",
+            "recoverFunds": "找回资金",
+            "recoverHint": "将资金原路退回源地址，或提取到该站点所在网络的自定义地址。",
+            "recoverReturn": "退回源地址",
+            "recoverWithdraw": "提取到指定地址",
+            "recoverAddressPlaceholder": "站点网络上的接收地址",
+            "recoverSubmit": "开始找回",
+            "recoverStarted": "已发起找回，状态稍后更新。",
+            "savePipeHint": "经常使用该路线？将其保存为永久 Pipe 通道地址。",
+            "savePipeButton": "保存为永久 Pipe",
+            "savedAsPipe": "已保存到我的 Pipes！",
+            "openPipes": "打开 Pipes",
+            "status": {
+                "PROVISIONING": "准备中",
+                "AWAITING_DEPOSIT": "等待充值",
+                "IN_PROGRESS": "处理中",
+                "COMPLETED": "已完成",
+                "ERROR": "需要处理",
+                "EXPIRED": "已过期"
+            }
         }
     },
     "newPool": {

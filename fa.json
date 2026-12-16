@@ -1202,7 +1202,7 @@
     "bridge": {
         "recAddress": "آدرس گیرنده را مشخص کنید",
         "via": "از طریق",
-        "accept": "接受",
+        "accept": "پذیرفتن",
         "notSelected": "انتخاب نشده",
         "bridgeProvider": "ارائه‌دهنده پل",
         "from": "از",
@@ -1222,7 +1222,8 @@
         "errors": {
             "noProvidersFound": "هیچ ارائه‌دهنده‌ای یافت نشد",
             "pleaseTryAgain": "لطفاً با توکن یا مقدار دیگری دوباره تلاش کنید",
-            "ratesError": "خطا در به‌روزرسانی نرخ‌ها. لطفاً دوباره تلاش کنید"
+            "ratesError": "خطا در به‌روزرسانی نرخ‌ها. لطفاً دوباره تلاش کنید",
+            "belowMinDeposit": "حداقل واریز برای این مسیر {amount} است"
         },
         "buttons": {
             "notAvailableProviders": "ارائه‌دهندگان در دسترس نیستند",
@@ -1231,7 +1232,10 @@
             "enterAmount": "مقدار را وارد کنید",
             "connectTonWallet": "اتصال کیف پول TON",
             "connectMultiWallet": "اتصال کیف پول چند زنجیره‌ای",
-            "enterReceiverAddress": "تنظیم آدرس گیرنده"
+            "enterReceiverAddress": "تنظیم آدرس گیرنده",
+            "reconnectTonWallet": "برای ورود، کیف‌پول TON را دوباره متصل کنید",
+            "creatingBridge": "در حال ساخت بریج...",
+            "minDeposit": "حداقل: {amount}"
         },
         "bridgePopup": {
             "chainTitle": "لیست زنجیره‌ها",
@@ -1241,15 +1245,15 @@
                 "allChains": "همه زنجیره‌ها",
                 "All": "همه",
                 "Popular": "محبوب",
-                "Promo": "تبلیغ",
+                "Promo": "پروموشن",
                 "Layer-2": "لایه-۲",
                 "EVM": "EVM"
             },
             "tokens": {
                 "All": "همه",
-                "Trending": "روندها",
-                "Gainers": "برندگان",
-                "Losers": "بازندگان"
+                "Trending": "پرطرفدار",
+                "Gainers": "بیشترین رشد",
+                "Losers": "بیشترین افت"
             }
         },
         "connectModal": {
@@ -1265,7 +1269,72 @@
             "minimumReceived": "حداقل دریافت",
             "receiverAddress": "آدرس گیرنده",
             "estimatedTime": "زمان تخمینی",
-            "estimatedFee": "هزینه تخمینی"
+            "estimatedFee": "هزینه تخمینی",
+            "routeDetails": "جزئیات مسیر",
+            "route": "مسیر",
+            "serviceFee": "کارمزد سرویس",
+            "networkGas": "گس شبکه",
+            "minDeposit": "حداقل واریز"
+        },
+        "modeDesc": "انتقال کراس‌چین بین شبکه‌ها",
+        "settings": {
+            "gasDropTitle": "گس برای گیرنده",
+            "gasDropHint": "در صورت نبود گس در آدرس گیرنده، مقدار کمی کوین بومی ارسال می‌شود.",
+            "gasDropAuto": "خودکار",
+            "gasDropOff": "خاموش",
+            "gasDropFixed": "ثابت"
+        },
+        "providers": {
+            "autoBest": "انتخاب خودکار بهترین مسیر"
+        },
+        "receiver": {
+            "hint": "آدرس گیرنده در شبکه {chain} را وارد کنید یا از کیف‌پول خود پر کنید.",
+            "memoLabel": "ممو / تگ (اختیاری، برای واریز صرافی)",
+            "memoPlaceholder": "ممو یا توضیح را وارد کنید"
+        },
+        "order": {
+            "title": "انتقال بریج",
+            "open": "مشاهده",
+            "provisioningTitle": "در حال آماده‌سازی آدرس واریز...",
+            "provisioningHint": "مسیر کراس‌چین در حال تنظیم است. معمولاً چند ثانیه طول می‌کشد.",
+            "depositAddressLabel": "{symbol} را روی شبکه {chain} به این آدرس بفرستید",
+            "showQr": "نمایش QR",
+            "hideQr": "پنهان کردن QR",
+            "copy": "کپی",
+            "copied": "کپی شد",
+            "exactAmount": "مبلغ ارسال",
+            "sendTon": "ارسال {amount} با کیف‌پول TON",
+            "sendEvm": "ارسال {amount} با کیف‌پول",
+            "sendTron": "ارسال {amount} با TronLink",
+            "confirmInWallet": "در کیف‌پول تأیید کنید...",
+            "iveSent": "وجه را ارسال کردم",
+            "checkingDeposit": "در حال بررسی...",
+            "scanningDeposit": "در حال اسکن شبکه...",
+            "expiresInHours": "انقضا در {h} ساعت و {m} دقیقه",
+            "expiresInMins": "انقضا در {m} دقیقه",
+            "progressTitle": "پیشرفت انتقال",
+            "waitingStep": "در انتظار",
+            "expiredHint": "این سفارش پیش از دریافت واریز منقضی شد. اگر دیرتر ارسال کردید می‌توانید از پایین بازیابی کنید.",
+            "resume": "ادامه",
+            "recoverFunds": "بازیابی وجه",
+            "recoverHint": "وجه را به آدرس مبدأ برگردانید یا به آدرس دلخواه در شبکه ایستگاه برداشت کنید.",
+            "recoverReturn": "بازگشت به مبدأ",
+            "recoverWithdraw": "برداشت به آدرس",
+            "recoverAddressPlaceholder": "آدرس گیرنده در شبکه ایستگاه",
+            "recoverSubmit": "شروع بازیابی",
+            "recoverStarted": "بازیابی شروع شد — وضعیت به‌زودی به‌روزرسانی می‌شود.",
+            "savePipeHint": "از این مسیر زیاد استفاده می‌کنید؟ آن را به‌عنوان Pipe دائمی ذخیره کنید.",
+            "savePipeButton": "ذخیره به‌عنوان Pipe دائمی",
+            "savedAsPipe": "در Pipeهای من ذخیره شد!",
+            "openPipes": "باز کردن Pipes",
+            "status": {
+                "PROVISIONING": "در حال آماده‌سازی",
+                "AWAITING_DEPOSIT": "در انتظار واریز",
+                "IN_PROGRESS": "در حال انجام",
+                "COMPLETED": "تکمیل شد",
+                "ERROR": "نیاز به بررسی",
+                "EXPIRED": "منقضی شده"
+            }
         }
     },
     "newPool": {

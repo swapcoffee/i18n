@@ -1182,34 +1182,38 @@
         "via": "через",
         "accept": "Прийняти",
         "notSelected": "Не вибрано",
-        "bridgeProvider": "Постачальник мосту",
-        "from": "З",
-        "to": "До",
-        "providersList": "Список постачальників",
+        "bridgeProvider": "Провайдер бриджу",
+        "from": "Звідки",
+        "to": "Куди",
+        "providersList": "Список провайдерів",
         "swapVia": "Обмін через",
         "selectChainAndToken": "Виберіть мережу та токен",
         "best": "Найкращий",
         "warn": "Попередження",
-        "invalidAddress": "Ця адреса гаманця виглядає неправильно. Спробуйте ще раз.",
-        "correctAddress": "Виглядає добре — адресу збережено.",
-        "depositInfo": "Адреса для внесення коштів",
+        "invalidAddress": "Схоже, адреса гаманця неправильна. Перевірте та спробуйте ще раз.",
+        "correctAddress": "Адреса в порядку — зберегли.",
+        "depositInfo": "Адреса для депозиту",
         "addressCopied": "Адресу скопійовано!",
         "addressNotCopied": "Адресу не скопійовано",
         "tokensMustBeSendingSoon": "Токени будуть зараховані на ваш гаманець найближчим часом.",
-        "awaitingDeposit": "Очікується депозит",
+        "awaitingDeposit": "Очікування депозиту",
         "errors": {
-            "noProvidersFound": "Постачальників не знайдено",
+            "noProvidersFound": "Провайдерів не знайдено",
             "pleaseTryAgain": "Спробуйте ще раз з іншим токеном або сумою",
-            "ratesError": "Помилка оновлення курсів. Спробуйте ще раз"
+            "ratesError": "Помилка оновлення курсів. Спробуйте ще раз",
+            "belowMinDeposit": "Мінімальний депозит для цього маршруту — {amount}"
         },
         "buttons": {
-            "notAvailableProviders": "Недоступні постачальники",
-            "selectProvider": "Виберіть постачальника",
-            "findProvider": "Пошук постачальників...",
+            "notAvailableProviders": "Немає доступних провайдерів",
+            "selectProvider": "Виберіть провайдера",
+            "findProvider": "Шукаємо провайдерів...",
             "enterAmount": "Введіть суму",
-            "connectTonWallet": "Підключити TON гаманець",
-            "connectMultiWallet": "Підключити мультигаманець",
-            "enterReceiverAddress": "Встановити адресу отримувача"
+            "connectTonWallet": "Підключити TON-гаманець",
+            "connectMultiWallet": "Підключити мультичейн-гаманець",
+            "enterReceiverAddress": "Вказати адресу отримувача",
+            "reconnectTonWallet": "Перепідключіть TON-гаманець для входу",
+            "creatingBridge": "Створюємо бридж...",
+            "minDeposit": "Мін.: {amount}"
         },
         "bridgePopup": {
             "chainTitle": "Список мереж",
@@ -1225,7 +1229,7 @@
             },
             "tokens": {
                 "All": "Усі",
-                "Trending": "Трендові",
+                "Trending": "У тренді",
                 "Gainers": "Зростаючі",
                 "Losers": "Спадаючі"
             }
@@ -1233,9 +1237,9 @@
         "connectModal": {
             "title": "Підключити гаманець",
             "receiverAddress": "Адреса отримувача",
-            "receiverAddressDescription1": "Ви можете ввести її вручну або скористатися підключенням гаманця.",
+            "receiverAddressDescription1": "Введіть її вручну або підставте з підключеного гаманця. ",
             "receiverAddressDescription2": "(Адреси CEX не підтримуються)",
-            "inputPlaceholder": "Введіть адресу в мережі",
+            "inputPlaceholder": "Введіть адресу в цій мережі",
             "clearBtn": "Очистити",
             "pasteBtn": "Вставити"
         },
@@ -1243,7 +1247,72 @@
             "minimumReceived": "Мінімум до отримання",
             "receiverAddress": "Адреса отримувача",
             "estimatedTime": "Орієнтовний час",
-            "estimatedFee": "Орієнтовна комісія"
+            "estimatedFee": "Орієнтовна комісія",
+            "routeDetails": "Деталі маршруту",
+            "route": "Маршрут",
+            "serviceFee": "Комісія сервісу",
+            "networkGas": "Мережевий газ",
+            "minDeposit": "Мінімальний депозит"
+        },
+        "modeDesc": "Кросчейн-переказ між мережами",
+        "settings": {
+            "gasDropTitle": "Газ для отримувача",
+            "gasDropHint": "Надішлемо трохи нативної монети отримувачу, якщо на його адресі немає газу.",
+            "gasDropAuto": "Авто",
+            "gasDropOff": "Вимк.",
+            "gasDropFixed": "Фікс."
+        },
+        "providers": {
+            "autoBest": "Обирати найкращий маршрут автоматично"
+        },
+        "receiver": {
+            "hint": "Введіть адресу отримувача в мережі {chain} або підставте з гаманця.",
+            "memoLabel": "Memo / тег (необовʼязково, для бірж)",
+            "memoPlaceholder": "Введіть memo або коментар"
+        },
+        "order": {
+            "title": "Переказ через бридж",
+            "open": "Відкрити",
+            "provisioningTitle": "Готуємо адресу депозиту...",
+            "provisioningHint": "Налаштовуємо кросчейн-маршрут. Зазвичай це триває кілька секунд.",
+            "depositAddressLabel": "Надішліть {symbol} у мережі {chain} на адресу",
+            "showQr": "Показати QR",
+            "hideQr": "Сховати QR",
+            "copy": "Копіювати",
+            "copied": "Скопійовано",
+            "exactAmount": "Сума до надсилання",
+            "sendTon": "Надіслати {amount} через TON-гаманець",
+            "sendEvm": "Надіслати {amount} через гаманець",
+            "sendTron": "Надіслати {amount} через TronLink",
+            "confirmInWallet": "Підтвердіть у гаманці...",
+            "iveSent": "Я надіслав кошти",
+            "checkingDeposit": "Перевіряємо...",
+            "scanningDeposit": "Скануємо мережу...",
+            "expiresInHours": "Спливає через {h} год {m} хв",
+            "expiresInMins": "Спливає через {m} хв",
+            "progressTitle": "Статус переказу",
+            "waitingStep": "Очікування",
+            "expiredHint": "Термін ордера минув до надходження депозиту. Якщо ви надіслали кошти пізніше, їх можна повернути нижче.",
+            "resume": "Продовжити",
+            "recoverFunds": "Повернути кошти",
+            "recoverHint": "Поверніть кошти на початкову адресу або виведіть на іншу адресу в мережі станції.",
+            "recoverReturn": "Повернути відправнику",
+            "recoverWithdraw": "Вивести на адресу",
+            "recoverAddressPlaceholder": "Адреса отримувача в мережі станції",
+            "recoverSubmit": "Запустити повернення",
+            "recoverStarted": "Повернення запущено — статус оновиться незабаром.",
+            "savePipeHint": "Часто користуєтесь цим маршрутом? Збережіть його як постійний Pipe.",
+            "savePipeButton": "Зберегти як постійний Pipe",
+            "savedAsPipe": "Збережено в Мої Pipes!",
+            "openPipes": "Відкрити Pipes",
+            "status": {
+                "PROVISIONING": "Підготовка",
+                "AWAITING_DEPOSIT": "Очікує депозит",
+                "IN_PROGRESS": "У процесі",
+                "COMPLETED": "Завершено",
+                "ERROR": "Потребує уваги",
+                "EXPIRED": "Термін минув"
+            }
         }
     },
     "newPool": {

@@ -1220,12 +1220,12 @@
         "to": "Hacia",
         "providersList": "Lista de proveedores",
         "swapVia": "Intercambiar vía",
-        "selectChainAndToken": "Seleccionar cadena y token",
+        "selectChainAndToken": "Selecciona red y token",
         "best": "Mejor",
         "warn": "Advertencia",
         "invalidAddress": "Esta dirección de billetera parece incorrecta. Inténtalo de nuevo.",
         "correctAddress": "Se ve bien — dirección guardada.",
-        "depositInfo": "Dirección de depósito para transferir fondos",
+        "depositInfo": "Dirección de depósito",
         "addressCopied": "¡Dirección copiada!",
         "addressNotCopied": "Dirección no copiada",
         "tokensMustBeSendingSoon": "Los tokens se acreditarán en tu billetera en breve.",
@@ -1233,7 +1233,8 @@
         "errors": {
             "noProvidersFound": "No se encontraron proveedores",
             "pleaseTryAgain": "Intenta nuevamente con otro token o cantidad",
-            "ratesError": "Error al actualizar las tasas. Intenta nuevamente"
+            "ratesError": "Error al actualizar las tasas. Intenta nuevamente",
+            "belowMinDeposit": "El depósito mínimo para esta ruta es {amount}"
         },
         "buttons": {
             "notAvailableProviders": "Proveedores no disponibles",
@@ -1242,18 +1243,21 @@
             "enterAmount": "Introduce cantidad",
             "connectTonWallet": "Conectar billetera TON",
             "connectMultiWallet": "Conectar billetera Multichain",
-            "enterReceiverAddress": "Establecer dirección del receptor"
+            "enterReceiverAddress": "Establecer dirección del receptor",
+            "reconnectTonWallet": "Reconecta tu wallet TON para iniciar sesión",
+            "creatingBridge": "Creando puente...",
+            "minDeposit": "Mín.: {amount}"
         },
         "bridgePopup": {
-            "chainTitle": "Lista de cadenas",
+            "chainTitle": "Lista de redes",
             "tokenTitle": "Lista de tokens",
             "bridgeSearchInput": "Buscar por nombre",
             "list": {
-                "allChains": "Todas las cadenas",
+                "allChains": "Todas las redes",
                 "All": "Todas",
                 "Popular": "Popular",
                 "Promo": "Promoción",
-                "Layer-2": "Capa-2",
+                "Layer-2": "Layer-2",
                 "EVM": "EVM"
             },
             "tokens": {
@@ -1276,7 +1280,72 @@
             "minimumReceived": "Mínimo recibido",
             "receiverAddress": "Dirección del receptor",
             "estimatedTime": "Tiempo estimado",
-            "estimatedFee": "Tarifa estimada"
+            "estimatedFee": "Tarifa estimada",
+            "routeDetails": "Detalles de la ruta",
+            "route": "Ruta",
+            "serviceFee": "Comisión del servicio",
+            "networkGas": "Gas de red",
+            "minDeposit": "Depósito mínimo"
+        },
+        "modeDesc": "Transferencia cross-chain entre redes",
+        "settings": {
+            "gasDropTitle": "Gas para el destinatario",
+            "gasDropHint": "Envía una pequeña cantidad de moneda nativa al destinatario si no tiene gas.",
+            "gasDropAuto": "Auto",
+            "gasDropOff": "No",
+            "gasDropFixed": "Fijo"
+        },
+        "providers": {
+            "autoBest": "Usar la mejor ruta automáticamente"
+        },
+        "receiver": {
+            "hint": "Introduce la dirección del destinatario en {chain} o complétala desde tu wallet.",
+            "memoLabel": "Memo / etiqueta (opcional, para exchanges)",
+            "memoPlaceholder": "Introduce memo o comentario"
+        },
+        "order": {
+            "title": "Transferencia Bridge",
+            "open": "Ver",
+            "provisioningTitle": "Preparando dirección de depósito...",
+            "provisioningHint": "Configurando tu ruta cross-chain. Suele tardar unos segundos.",
+            "depositAddressLabel": "Envía {symbol} en {chain} a",
+            "showQr": "Mostrar QR",
+            "hideQr": "Ocultar QR",
+            "copy": "Copiar",
+            "copied": "Copiado",
+            "exactAmount": "Cantidad a enviar",
+            "sendTon": "Enviar {amount} con TON Wallet",
+            "sendEvm": "Enviar {amount} con Wallet",
+            "sendTron": "Enviar {amount} con TronLink",
+            "confirmInWallet": "Confirma en la wallet...",
+            "iveSent": "Ya envié los fondos",
+            "checkingDeposit": "Comprobando...",
+            "scanningDeposit": "Escaneando red...",
+            "expiresInHours": "Expira en {h}h {m}m",
+            "expiresInMins": "Expira en {m}m",
+            "progressTitle": "Progreso de la transferencia",
+            "waitingStep": "En espera",
+            "expiredHint": "Esta orden expiró antes de detectar un depósito. Si enviaste fondos tarde, puedes recuperarlos abajo.",
+            "resume": "Reanudar",
+            "recoverFunds": "Recuperar fondos",
+            "recoverHint": "Devuelve los fondos a tu dirección de origen o retíralos a otra dirección en la red de la estación.",
+            "recoverReturn": "Devolver al origen",
+            "recoverWithdraw": "Retirar a dirección",
+            "recoverAddressPlaceholder": "Dirección del destinatario en la red de la estación",
+            "recoverSubmit": "Iniciar recuperación",
+            "recoverStarted": "Recuperación iniciada — el estado se actualizará en breve.",
+            "savePipeHint": "¿Usas esta ruta a menudo? Guárdala como una dirección Pipe permanente.",
+            "savePipeButton": "Guardar como Pipe permanente",
+            "savedAsPipe": "¡Guardado en Mis Pipes!",
+            "openPipes": "Abrir Pipes",
+            "status": {
+                "PROVISIONING": "Preparando",
+                "AWAITING_DEPOSIT": "Esperando depósito",
+                "IN_PROGRESS": "En progreso",
+                "COMPLETED": "Completado",
+                "ERROR": "Requiere atención",
+                "EXPIRED": "Expirado"
+            }
         }
     },
     "newPool": {
