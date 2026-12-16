@@ -1211,7 +1211,7 @@
             "connectTonWallet": "Підключити TON-гаманець",
             "connectMultiWallet": "Підключити мультичейн-гаманець",
             "enterReceiverAddress": "Вказати адресу отримувача",
-            "reconnectTonWallet": "Перепідключіть TON-гаманець для входу",
+            "reconnectTonWallet": "Перепідключити TON-гаманець",
             "creatingBridge": "Створюємо бридж...",
             "minDeposit": "Мін.: {amount}"
         },
@@ -1230,8 +1230,8 @@
             "tokens": {
                 "All": "Усі",
                 "Trending": "У тренді",
-                "Gainers": "Зростаючі",
-                "Losers": "Спадаючі"
+                "Gainers": "Лідери зростання",
+                "Losers": "Лідери падіння"
             }
         },
         "connectModal": {
@@ -1239,7 +1239,7 @@
             "receiverAddress": "Адреса отримувача",
             "receiverAddressDescription1": "Введіть її вручну або підставте з підключеного гаманця. ",
             "receiverAddressDescription2": "(Адреси CEX не підтримуються)",
-            "inputPlaceholder": "Введіть адресу в цій мережі",
+            "inputPlaceholder": "Введіть адресу в мережі",
             "clearBtn": "Очистити",
             "pasteBtn": "Вставити"
         },
@@ -1285,9 +1285,9 @@
             "sendEvm": "Надіслати {amount} через гаманець",
             "sendTron": "Надіслати {amount} через TronLink",
             "confirmInWallet": "Підтвердіть у гаманці...",
-            "iveSent": "Я надіслав кошти",
+            "iveSent": "Кошти надіслано",
             "checkingDeposit": "Перевіряємо...",
-            "scanningDeposit": "Скануємо мережу...",
+            "scanningDeposit": "Скануємо блокчейн...",
             "expiresInHours": "Спливає через {h} год {m} хв",
             "expiresInMins": "Спливає через {m} хв",
             "progressTitle": "Статус переказу",
@@ -1307,7 +1307,7 @@
             "openPipes": "Відкрити Pipes",
             "status": {
                 "PROVISIONING": "Підготовка",
-                "AWAITING_DEPOSIT": "Очікує депозит",
+                "AWAITING_DEPOSIT": "Очікує на депозит",
                 "IN_PROGRESS": "У процесі",
                 "COMPLETED": "Завершено",
                 "ERROR": "Потребує уваги",

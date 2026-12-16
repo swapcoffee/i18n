@@ -1204,17 +1204,17 @@
         "via": "از طریق",
         "accept": "پذیرفتن",
         "notSelected": "انتخاب نشده",
-        "bridgeProvider": "ارائه‌دهنده پل",
+        "bridgeProvider": "ارائه‌دهنده بریج",
         "from": "از",
         "to": "به",
         "providersList": "لیست ارائه‌دهندگان",
         "swapVia": "مبادله از طریق",
-        "selectChainAndToken": "زنجیره و توکن را انتخاب کنید",
+        "selectChainAndToken": "شبکه و توکن را انتخاب کنید",
         "best": "بهترین",
         "warn": "هشدار",
         "invalidAddress": "این آدرس کیف پول به نظر نادرست است. دوباره تلاش کنید.",
         "correctAddress": "به نظر خوب می‌رسد — آدرس ذخیره شد.",
-        "depositInfo": "آدرس واریز برای انتقال وجوه",
+        "depositInfo": "آدرس واریز",
         "addressCopied": "آدرس کپی شد!",
         "addressNotCopied": "آدرس کپی نشد",
         "tokensMustBeSendingSoon": "توکن‌ها به زودی به کیف پول شما واریز خواهند شد.",
@@ -1238,15 +1238,15 @@
             "minDeposit": "حداقل: {amount}"
         },
         "bridgePopup": {
-            "chainTitle": "لیست زنجیره‌ها",
+            "chainTitle": "لیست شبکه‌ها",
             "tokenTitle": "لیست توکن‌ها",
             "bridgeSearchInput": "جستجو بر اساس نام",
             "list": {
-                "allChains": "همه زنجیره‌ها",
+                "allChains": "همه شبکه‌ها",
                 "All": "همه",
                 "Popular": "محبوب",
                 "Promo": "پروموشن",
-                "Layer-2": "لایه-۲",
+                "Layer-2": "Layer-2",
                 "EVM": "EVM"
             },
             "tokens": {
@@ -1261,7 +1261,7 @@
             "receiverAddress": "آدرس گیرنده",
             "receiverAddressDescription1": "می‌توانید آن را به صورت دستی وارد کنید یا از اتصال کیف پول استفاده کنید.",
             "receiverAddressDescription2": "(آدرس‌های CEX پشتیبانی نمی‌شوند)",
-            "inputPlaceholder": "آدرس را در شبکه وارد کنید",
+            "inputPlaceholder": "آدرس گیرنده در شبکه",
             "clearBtn": "پاک کردن",
             "pasteBtn": "چسباندن"
         },

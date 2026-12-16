@@ -1215,7 +1215,7 @@
         "via": "vía",
         "accept": "Aceptar",
         "notSelected": "No seleccionado",
-        "bridgeProvider": "Proveedor de puente",
+        "bridgeProvider": "Proveedor de bridge",
         "from": "Desde",
         "to": "Hacia",
         "providersList": "Lista de proveedores",
@@ -1237,7 +1237,7 @@
             "belowMinDeposit": "El depósito mínimo para esta ruta es {amount}"
         },
         "buttons": {
-            "notAvailableProviders": "Proveedores no disponibles",
+            "notAvailableProviders": "No hay proveedores disponibles",
             "selectProvider": "Seleccionar proveedor",
             "findProvider": "Buscando proveedores...",
             "enterAmount": "Introduce cantidad",
@@ -1245,7 +1245,7 @@
             "connectMultiWallet": "Conectar billetera Multichain",
             "enterReceiverAddress": "Establecer dirección del receptor",
             "reconnectTonWallet": "Reconecta tu wallet TON para iniciar sesión",
-            "creatingBridge": "Creando puente...",
+            "creatingBridge": "Creando bridge...",
             "minDeposit": "Mín.: {amount}"
         },
         "bridgePopup": {
@@ -1292,7 +1292,7 @@
             "gasDropTitle": "Gas para el destinatario",
             "gasDropHint": "Envía una pequeña cantidad de moneda nativa al destinatario si no tiene gas.",
             "gasDropAuto": "Auto",
-            "gasDropOff": "No",
+            "gasDropOff": "Desact.",
             "gasDropFixed": "Fijo"
         },
         "providers": {
@@ -1320,7 +1320,7 @@
             "confirmInWallet": "Confirma en la wallet...",
             "iveSent": "Ya envié los fondos",
             "checkingDeposit": "Comprobando...",
-            "scanningDeposit": "Escaneando red...",
+            "scanningDeposit": "Escaneando blockchain...",
             "expiresInHours": "Expira en {h}h {m}m",
             "expiresInMins": "Expira en {m}m",
             "progressTitle": "Progreso de la transferencia",
